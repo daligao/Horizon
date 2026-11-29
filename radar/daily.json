@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T07:49:06.124827+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:27:40.590196+00:00",
   "total_collected": 191,
-  "after_filtering": 48,
+  "after_filtering": 45,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -16,35 +16,65 @@
   },
   "items": [
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
       "source": "Hacker News",
-      "published_at": "2026-11-27T19:42:25+00:00",
+      "published_at": "2026-11-28T20:07:37+00:00",
       "excerpt": "",
-      "popularity": 363,
-      "category": "Technology",
+      "popularity": 383,
+      "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches technology terms: space",
+        "Matches ai tools terms: ai",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 363"
+        "Hacker News score: 383"
       ]
     },
     {
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
-      "published_at": "2026-11-27T08:28:08+00:00",
+      "published_at": "2026-11-28T10:37:40+00:00",
       "excerpt": "",
-      "popularity": 676,
+      "popularity": 961,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
         "Matches ai tools terms: claude",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 676"
+        "Hacker News score: 961"
+      ]
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T22:12:15+00:00",
+      "excerpt": "",
+      "popularity": 289,
+      "category": "AI Tools",
+      "score": 56,
+      "reasons": [
+        "Matches ai tools terms: github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 289"
+      ]
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "source": "Simon Willison",
+      "published_at": "2026-11-28T17:45:40+00:00",
+      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -87,32 +117,70 @@
       ]
     },
     {
-      "title": "This ER Doctor Became a Hospital\u2019s First Clinical AI Engineer",
-      "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-11-27T14:00:01+00:00",
-      "excerpt": "When Boston Children\u2019s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn\u2019t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context. Dinesh Rai Employer: Boston Children\u2019s Hospital Occ",
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
       "category": "AI Tools",
-      "score": 49,
+      "score": 46,
       "reasons": [
-        "Matches ai tools terms: ai, llm",
+        "Matches ai tools terms: ai, claude",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "source": "Hacker News",
-      "published_at": "2026-11-27T20:23:14+00:00",
-      "excerpt": "",
-      "popularity": 56,
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T17:46:47+00:00",
+      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "category": "AI Tools",
-      "score": 44,
+      "score": 46,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "url": "https://bugstage.dev/",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T03:00:00+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
       "reasons": [
         "Matches ai tools terms: ai",
         "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 56"
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T06:21:04+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T22:28:01+00:00",
+      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -122,119 +190,24 @@
       "published_at": "2026-11-27T23:57:17+00:00",
       "excerpt": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io ",
       "category": "AI Tools",
-      "score": 43,
+      "score": 33,
       "reasons": [
         "Matches ai tools terms: claude",
         "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
-      "url": "https://roboticoverlords.org/tinyhat",
-      "source": "Lobsters",
-      "published_at": "2026-11-27T09:11:13+00:00",
-      "excerpt": "Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a >= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4. One possible use is to buy a cheap x86 machine for younger members of a family, to completely brain wash inspire them into getting into graphics programming and appreciating retr",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Build your own Paint",
-      "url": "https://www.buildyourownpaint.com/en",
-      "source": "Lobsters",
-      "published_at": "2026-11-27T16:22:36+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Curb impacts of AI on programming to maintain EU sovereignty",
-      "url": "https://www.draketo.de/software/curb-ai-impact",
-      "source": "Lobsters",
-      "published_at": "2026-11-27T07:00:03+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand",
-      "source": "MIT Technology Review",
-      "published_at": "2026-11-27T13:00:00+00:00",
-      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world\u2019s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.\u2026",
-      "category": "AI Tools",
-      "score": 38,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind",
-      "source": "MIT Technology Review",
-      "published_at": "2026-11-27T10:00:00+00:00",
-      "excerpt": "Over the last few weeks, I\u2019ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He\u2019s also taking\u2026",
-      "category": "AI Tools",
-      "score": 38,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "source": "TechCrunch",
-      "published_at": "2026-11-26T20:03:54+00:00",
-      "excerpt": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "category": "Technology",
-      "score": 36,
-      "reasons": [
-        "Matches technology terms: chip, manufacturing",
         "Published this week"
       ]
     },
     {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
       "source": "Simon Willison",
-      "published_at": "2026-11-27T00:26:17+00:00",
-      "excerpt": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "category": "AI Tools",
-      "score": 33,
+      "published_at": "2026-11-28T06:28:23+00:00",
+      "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "category": "Indie Business",
+      "score": 22,
       "reasons": [
-        "Matches ai tools terms: mcp",
         "Trusted specialist source",
-        "Published this week"
-      ]
-    },
-    {
-      "title": "Is Alice Huang a spy or not?",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not",
-      "source": "TechCrunch",
-      "published_at": "2026-11-26T20:00:00+00:00",
-      "excerpt": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "category": "AI Tools",
-      "score": 25,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published this week"
+        "Published in the last 30 hours"
       ]
     }
   ]

@@ -1,14 +1,32 @@
-# Horizon Daily Radar — 2026-11-28
+# Horizon Daily Radar — 2026-11-29
 
-Collected: 191 · After filtering: 48 · Selected: 16
+Collected: 191 · After filtering: 45 · Selected: 14
 
 Rules-only ranking; no AI summary or external AI service was used.
 
+## Indie Business
+
+### [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie) — 22/100
+Source: Simon Willison · Published: 2026-11-28T06:28:23+00:00
+Reason: Trusted specialist source; Published in the last 30 hours
+
 ## AI Tools
 
-### [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) — 57/100
-Source: Hacker News · Published: 2026-11-27T08:28:08+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 676
+### [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) — 57/100
+Source: Hacker News · Published: 2026-11-28T20:07:37+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 383
+
+### [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — 57/100
+Source: Hacker News · Published: 2026-11-28T10:37:40+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 961
+
+### [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — 56/100
+Source: Hacker News · Published: 2026-11-28T22:12:15+00:00
+Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours; Hacker News score: 289
+
+### [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations) — 54/100
+Source: Simon Willison · Published: 2026-11-28T17:45:40+00:00
+Reason: Matches ai tools terms: ai, llm; Trusted specialist source; Published in the last 30 hours
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 52/100
 Source: GitHub Trending · Published: Unknown
@@ -22,52 +40,26 @@ Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [This ER Doctor Became a Hospital’s First Clinical AI Engineer](https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai) — 49/100
-Source: IEEE Spectrum · Published: 2026-11-27T14:00:01+00:00
-Reason: Matches ai tools terms: ai, llm; Published in the last 30 hours
+### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work) — 46/100
+Source: TechCrunch · Published: 2026-11-28T20:45:00+00:00
+Reason: Matches ai tools terms: ai, claude; Published in the last 30 hours
 
-### [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero) — 44/100
-Source: Hacker News · Published: 2026-11-27T20:23:14+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 56
+### [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors) — 46/100
+Source: TechCrunch · Published: 2026-11-28T17:46:47+00:00
+Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
 
-### [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts) — 43/100
+### [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev/) — 39/100
+Source: Lobsters · Published: 2026-11-29T03:00:00+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+
+### [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language) — 39/100
+Source: Lobsters · Published: 2026-11-29T06:21:04+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+
+### [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s) — 35/100
+Source: TechCrunch · Published: 2026-11-28T22:28:01+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
+
+### [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts) — 33/100
 Source: Simon Willison · Published: 2026-11-27T23:57:17+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours
-
-### [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat) — 39/100
-Source: Lobsters · Published: 2026-11-27T09:11:13+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [Build your own Paint](https://www.buildyourownpaint.com/en) — 39/100
-Source: Lobsters · Published: 2026-11-27T16:22:36+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [Curb impacts of AI on programming to maintain EU sovereignty](https://www.draketo.de/software/curb-ai-impact) — 39/100
-Source: Lobsters · Published: 2026-11-27T07:00:03+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [The Download: Innovators Under 35 nominations are open, and a bionic window into the mind](https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand) — 38/100
-Source: MIT Technology Review · Published: 2026-11-27T13:00:00+00:00
-Reason: Matches ai tools terms: ai; Published in the last 30 hours
-
-### [How cutting-edge prosthetics can help probe the human mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind) — 38/100
-Source: MIT Technology Review · Published: 2026-11-27T10:00:00+00:00
-Reason: Matches ai tools terms: ai; Published in the last 30 hours
-
-### [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp) — 33/100
-Source: Simon Willison · Published: 2026-11-27T00:26:17+00:00
-Reason: Matches ai tools terms: mcp; Trusted specialist source; Published this week
-
-### [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not) — 25/100
-Source: TechCrunch · Published: 2026-11-26T20:00:00+00:00
-Reason: Matches ai tools terms: ai; Published this week
-
-## Technology
-
-### [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform) — 57/100
-Source: Hacker News · Published: 2026-11-27T19:42:25+00:00
-Reason: Matches technology terms: space; Trusted specialist source; Published in the last 30 hours; Hacker News score: 363
-
-### [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia) — 36/100
-Source: TechCrunch · Published: 2026-11-26T20:03:54+00:00
-Reason: Matches technology terms: chip, manufacturing; Published this week
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published this week
