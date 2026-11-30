@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:22:24.177922+00:00",
+  "total_collected": 191,
+  "after_filtering": 46,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (16)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (30)"
+  },
+  "items": [
+    {
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T00:53:27+00:00",
+      "excerpt": "",
+      "popularity": 165,
+      "category": "Technology",
+      "score": 65,
+      "reasons": [
+        "Matches technology terms: gpu",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 165"
+      ]
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T23:39:37+00:00",
+      "excerpt": "",
+      "popularity": 326,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 326"
+      ]
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "source": "Simon Willison",
+      "published_at": "2026-11-29T23:58:09+00:00",
+      "excerpt": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around underst",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T13:00:30+00:00",
+      "excerpt": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\". I'm not a physicist; my background is software engineering, but I've been working in the quantum computing industry for the last 4.5 years, developing the vertical stack of superconducting quantum computers and quantum-classical h",
+      "category": "Indie Business",
+      "score": 54,
+      "reasons": [
+        "Matches indie business terms: profit",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T17:26:09+00:00",
+      "excerpt": "",
+      "popularity": 236,
+      "category": "Discoveries",
+      "score": 53,
+      "reasons": [
+        "Matches discoveries terms: database",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 236"
+      ]
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code H",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: codex, claude, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"\u5927\u9053\u81f3\u7b80\" \u4e2d\u6587 | English \u6b64\u5f00\u6e90\u9879\u76ee\u65e8\u5728\u5b8c\u5168\u4ece 0 \u5f00\u59cb\uff0c\u4ec5\u7528 3 \u5757\u94b1\u6210\u672c\u4e0e 2 \u5c0f\u65f6\u8bad\u7ec3\u65f6\u95f4\uff0c\u5373\u53ef\u8bad\u7ec3\u51fa\u89c4\u6a21\u7ea6\u4e3a 64M \u7684\u8d85\u5c0f\u8bed\u8a00\u6a21\u578b MiniMind\u3002 MiniMind \u7cfb\u5217\u6781\u5176\u8f7b\u91cf\uff0c\u4e3b\u7ebf\u6700\u5c0f\u7248\u672c\u4f53\u79ef\u7ea6\u4e3a GPT-3 \u7684 $\\frac{1}{2700}$\uff0c\u529b\u6c42\u8ba9\u666e\u901a\u4e2a\u4eba GPU \u4e5f\u80fd\u5feb\u901f\u5b8c\u6210\u8bad\u7ec3\u4e0e\u590d\u73b0\u3002 \u9879\u76ee\u540c\u65f6\u5f00\u6e90\u4e86\u5927\u6a21\u578b\u7684\u6781\u7b80\u7ed3\u6784\u4e0e\u5b8c\u6574\u8bad\u7ec3\u94fe\u8def\uff0c\u8986\u76d6 MoE\u3001\u6570\u636e\u6e05\u6d17\u3001\u9884\u8bad\u7ec3\uff08Pretrain\uff09\u3001\u76d1\u7763\u5fae\u8c03\uff08SFT\uff09\u3001LoRA\u3001RLHF\uff08DPO\uff09\u3001RLAIF\uff08PPO / GRPO / CISPO\uff09\u3001Tool Use\u3001Agentic RL\u3001\u81ea\u9002\u5e94\u601d\u8003\u4e0e\u6a21\u578b\u84b8\u998f\u7b49\u5168\u8fc7\u7a0b\u4ee3\u7801\u3002 MiniMind \u540c\u65f6\u62d3\u5c55\u4e86\u89c6\u89c9\u6a21\u6001\u6a21\u578b MiniMind-V \u3001\u591a\u6a21\u6001 Omni \u6a21\u578b MiniMind-O \u3001\u6269\u6563\u8bed\u8a00\u6a21\u578b\uff08MiniMind-dLM\uff09\u3001\u7ebf\u6027\u6a21\u578b\uff08MiniM",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.dev An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 52 diagram types. No shadows. No Mermaid slop. Website \u00b7 Gallery \u00b7 Changelog Install \u00b7 What it makes \u00b7 Quickstart \u00b7 Match your brand \u00b7 Import \u00b7 Export \u00b7 Contributing npx skills add cathrynlavery/diagram-desig",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "source": "Simon Willison",
+      "published_at": "2026-11-29T22:28:22+00:00",
+      "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T20:18:12+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "If you want failover to work, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T18:55:41+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "category": "AI Tools",
+      "score": 36,
+      "reasons": [
+        "Matches ai tools terms: ai, claude",
+        "Published this week"
+      ]
+    },
+    {
+      "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "source": "TechCrunch",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "excerpt": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "category": "Indie Business",
+      "score": 35,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "source": "TechCrunch",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
