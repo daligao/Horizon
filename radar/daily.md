@@ -1,32 +1,28 @@
-# Horizon Daily Radar — 2026-11-29
+# Horizon Daily Radar — 2026-11-30
 
-Collected: 191 · After filtering: 45 · Selected: 14
+Collected: 191 · After filtering: 46 · Selected: 14
 
 Rules-only ranking; no AI summary or external AI service was used.
 
 ## Indie Business
 
-### [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie) — 22/100
-Source: Simon Willison · Published: 2026-11-28T06:28:23+00:00
-Reason: Trusted specialist source; Published in the last 30 hours
+### [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers) — 54/100
+Source: Lobsters · Published: 2026-11-29T13:00:30+00:00
+Reason: Matches indie business terms: profit; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets) — 35/100
+Source: TechCrunch · Published: 2026-11-30T00:00:00+00:00
+Reason: Matches indie business terms: launch; Published in the last 30 hours
 
 ## AI Tools
 
-### [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) — 57/100
-Source: Hacker News · Published: 2026-11-28T20:07:37+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 383
+### [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — 57/100
+Source: Hacker News · Published: 2026-11-29T23:39:37+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 326
 
-### [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) — 57/100
-Source: Hacker News · Published: 2026-11-28T10:37:40+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 961
-
-### [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — 56/100
-Source: Hacker News · Published: 2026-11-28T22:12:15+00:00
-Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours; Hacker News score: 289
-
-### [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations) — 54/100
-Source: Simon Willison · Published: 2026-11-28T17:45:40+00:00
-Reason: Matches ai tools terms: ai, llm; Trusted specialist source; Published in the last 30 hours
+### [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast) — 54/100
+Source: Simon Willison · Published: 2026-11-29T23:58:09+00:00
+Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published in the last 30 hours
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 52/100
 Source: GitHub Trending · Published: Unknown
@@ -40,26 +36,34 @@ Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work) — 46/100
+### [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils) — 43/100
+Source: Simon Willison · Published: 2026-11-29T22:28:22+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+
+### [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox) — 39/100
+Source: Lobsters · Published: 2026-11-29T20:18:12+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+
+### [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often) — 39/100
+Source: Lobsters · Published: 2026-11-29T18:55:41+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+
+### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work) — 36/100
 Source: TechCrunch · Published: 2026-11-28T20:45:00+00:00
-Reason: Matches ai tools terms: ai, claude; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, claude; Published this week
 
-### [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors) — 46/100
-Source: TechCrunch · Published: 2026-11-28T17:46:47+00:00
-Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
-
-### [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev/) — 39/100
-Source: Lobsters · Published: 2026-11-29T03:00:00+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language) — 39/100
-Source: Lobsters · Published: 2026-11-29T06:21:04+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s) — 35/100
-Source: TechCrunch · Published: 2026-11-28T22:28:01+00:00
+### [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates) — 35/100
+Source: TechCrunch · Published: 2026-11-29T21:29:31+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
-### [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts) — 33/100
-Source: Simon Willison · Published: 2026-11-27T23:57:17+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published this week
+## Technology
+
+### [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) — 65/100
+Source: Hacker News · Published: 2026-11-30T00:53:27+00:00
+Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 165
+
+## Discoveries
+
+### [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) — 53/100
+Source: Hacker News · Published: 2026-11-29T17:26:09+00:00
+Reason: Matches discoveries terms: database; Trusted specialist source; Published in the last 30 hours; Hacker News score: 236

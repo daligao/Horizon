@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:27:40.590196+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:22:24.177922+00:00",
   "total_collected": 191,
-  "after_filtering": 45,
+  "after_filtering": 46,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -16,65 +16,81 @@
   },
   "items": [
     {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
       "source": "Hacker News",
-      "published_at": "2026-11-28T20:07:37+00:00",
+      "published_at": "2026-11-30T00:53:27+00:00",
       "excerpt": "",
-      "popularity": 383,
-      "category": "AI Tools",
-      "score": 57,
+      "popularity": 165,
+      "category": "Technology",
+      "score": 65,
       "reasons": [
-        "Matches ai tools terms: ai",
+        "Matches technology terms: gpu",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 383"
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 165"
       ]
     },
     {
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "published_at": "2026-11-28T10:37:40+00:00",
+      "published_at": "2026-11-29T23:39:37+00:00",
       "excerpt": "",
-      "popularity": 961,
+      "popularity": 326,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
         "Matches ai tools terms: claude",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 961"
+        "Hacker News score: 326"
       ]
     },
     {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "source": "Hacker News",
-      "published_at": "2026-11-28T22:12:15+00:00",
-      "excerpt": "",
-      "popularity": 289,
-      "category": "AI Tools",
-      "score": 56,
-      "reasons": [
-        "Matches ai tools terms: github",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 289"
-      ]
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
       "source": "Simon Willison",
-      "published_at": "2026-11-28T17:45:40+00:00",
-      "excerpt": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho",
+      "published_at": "2026-11-29T23:58:09+00:00",
+      "excerpt": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around underst",
       "category": "AI Tools",
       "score": 54,
       "reasons": [
-        "Matches ai tools terms: ai, llm",
+        "Matches ai tools terms: ai, agent",
         "Trusted specialist source",
         "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T13:00:30+00:00",
+      "excerpt": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\". I'm not a physicist; my background is software engineering, but I've been working in the quantum computing industry for the last 4.5 years, developing the vertical stack of superconducting quantum computers and quantum-classical h",
+      "category": "Indie Business",
+      "score": 54,
+      "reasons": [
+        "Matches indie business terms: profit",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T17:26:09+00:00",
+      "excerpt": "",
+      "popularity": 236,
+      "category": "Discoveries",
+      "score": 53,
+      "reasons": [
+        "Matches discoveries terms: database",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 236"
       ]
     },
     {
@@ -117,96 +133,83 @@
       ]
     },
     {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+      "source": "Simon Willison",
+      "published_at": "2026-11-29T22:28:22+00:00",
+      "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T20:18:12+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "If you want failover to work, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often",
+      "source": "Lobsters",
+      "published_at": "2026-11-29T18:55:41+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
       "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
       "source": "TechCrunch",
       "published_at": "2026-11-28T20:45:00+00:00",
       "excerpt": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
       "category": "AI Tools",
-      "score": 46,
+      "score": 36,
       "reasons": [
         "Matches ai tools terms: ai, claude",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "source": "TechCrunch",
-      "published_at": "2026-11-28T17:46:47+00:00",
-      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "category": "AI Tools",
-      "score": 46,
-      "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "BugStage - Git web server and discussions board for single-maintainers",
-      "url": "https://bugstage.dev/",
-      "source": "Lobsters",
-      "published_at": "2026-11-29T03:00:00+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-      "url": "https://danilafe.com/blog/verifiable_language",
-      "source": "Lobsters",
-      "published_at": "2026-11-29T06:21:04+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s",
-      "source": "TechCrunch",
-      "published_at": "2026-11-28T22:28:01+00:00",
-      "excerpt": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "category": "AI Tools",
-      "score": 35,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts",
-      "source": "Simon Willison",
-      "published_at": "2026-11-27T23:57:17+00:00",
-      "excerpt": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io ",
-      "category": "AI Tools",
-      "score": 33,
-      "reasons": [
-        "Matches ai tools terms: claude",
-        "Trusted specialist source",
         "Published this week"
       ]
     },
     {
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
-      "source": "Simon Willison",
-      "published_at": "2026-11-28T06:28:23+00:00",
-      "excerpt": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
+      "source": "TechCrunch",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "excerpt": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
       "category": "Indie Business",
-      "score": 22,
+      "score": 35,
       "reasons": [
-        "Trusted specialist source",
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "source": "TechCrunch",
+      "published_at": "2026-11-29T21:29:31+00:00",
+      "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
         "Published in the last 30 hours"
       ]
     }
