@@ -1,28 +1,40 @@
-# Horizon Daily Radar — 2026-11-30
+# Horizon Daily Radar — 2026-12-01
 
-Collected: 191 · After filtering: 46 · Selected: 14
+Collected: 191 · After filtering: 68 · Selected: 18
 
 Rules-only ranking; no AI summary or external AI service was used.
 
 ## Indie Business
 
-### [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers) — 54/100
-Source: Lobsters · Published: 2026-11-29T13:00:30+00:00
-Reason: Matches indie business terms: profit; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
-
-### [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets) — 35/100
-Source: TechCrunch · Published: 2026-11-30T00:00:00+00:00
-Reason: Matches indie business terms: launch; Published in the last 30 hours
+### [YouTube launches year-end recaps for videos and music](https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music) — 50/100
+Source: TechCrunch · Published: 2026-12-01T14:00:00+00:00
+Reason: Matches indie business terms: launch; Published in the last 30 hours; Includes concrete operating or outcome data
 
 ## AI Tools
 
-### [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — 57/100
-Source: Hacker News · Published: 2026-11-29T23:39:37+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 326
+### [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic) — 65/100
+Source: Hacker News · Published: 2026-12-01T03:08:58+00:00
+Reason: Matches ai tools terms: ai, cloudflare; Trusted specialist source; Published in the last 30 hours; Hacker News score: 246
 
-### [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast) — 54/100
-Source: Simon Willison · Published: 2026-11-29T23:58:09+00:00
-Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published in the last 30 hours
+### [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization) — 64/100
+Source: MIT Technology Review · Published: 2026-12-01T12:00:00+00:00
+Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [More agents, fewer blind spots: Inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review) — 63/100
+Source: GitHub Blog · Published: 2026-11-30T17:30:00+00:00
+Reason: Matches ai tools terms: ai, agent, github; Trusted specialist source; Published in the last 30 hours
+
+### [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress) — 58/100
+Source: Simon Willison · Published: 2026-11-30T19:57:27+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) — 57/100
+Source: Hacker News · Published: 2026-11-30T19:48:01+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 549
+
+### [Advent of CVE - 24 daily security puzzles on a 100% static site](https://adventofcve.com/) — 54/100
+Source: Lobsters · Published: 2026-12-01T09:14:30+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 52/100
 Source: GitHub Trending · Published: Unknown
@@ -36,34 +48,38 @@ Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils) — 43/100
-Source: Simon Willison · Published: 2026-11-29T22:28:22+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+### [Google expands its tools for publishers as search traffic dries up](https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up) — 50/100
+Source: TechCrunch · Published: 2026-12-01T16:01:24+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox) — 39/100
-Source: Lobsters · Published: 2026-11-29T20:18:12+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+### [FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome) — 50/100
+Source: TechCrunch · Published: 2026-12-01T14:00:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often) — 39/100
-Source: Lobsters · Published: 2026-11-29T18:55:41+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+### [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network) — 49/100
+Source: MIT Technology Review · Published: 2026-12-01T15:00:00+00:00
+Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
 
-### [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work) — 36/100
-Source: TechCrunch · Published: 2026-11-28T20:45:00+00:00
-Reason: Matches ai tools terms: ai, claude; Published this week
+### [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response) — 49/100
+Source: MIT Technology Review · Published: 2026-12-01T13:00:00+00:00
+Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
 
-### [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates) — 35/100
-Source: TechCrunch · Published: 2026-11-29T21:29:31+00:00
+### [Glenn Zorpette: The Editor Who Went to See for Himself](https://spectrum.ieee.org/glenn-zorpette-retires) — 38/100
+Source: IEEE Spectrum · Published: 2026-12-01T14:00:01+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Technology
 
-### [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) — 65/100
-Source: Hacker News · Published: 2026-11-30T00:53:27+00:00
-Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 165
+### [Hetzner Inference API](https://www.hetzner.com/ai/inference-api) — 57/100
+Source: Hacker News · Published: 2026-12-01T08:51:47+00:00
+Reason: Matches technology terms: inference; Trusted specialist source; Published in the last 30 hours; Hacker News score: 411
 
 ## Discoveries
 
-### [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) — 53/100
-Source: Hacker News · Published: 2026-11-29T17:26:09+00:00
-Reason: Matches discoveries terms: database; Trusted specialist source; Published in the last 30 hours; Hacker News score: 236
+### [Private vulnerability reporting is reshaping open source security on GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github) — 52/100
+Source: GitHub Blog · Published: 2026-11-30T16:00:00+00:00
+Reason: Matches discoveries terms: open source, github; Trusted specialist source; Published in the last 30 hours
+
+### [A design for a mechanical computer](https://timhutton.github.io/2026/11/30/mechanical-computer.html) — 39/100
+Source: Lobsters · Published: 2026-12-01T14:34:46+00:00
+Reason: Matches discoveries terms: design; Trusted specialist source; Published in the last 30 hours
