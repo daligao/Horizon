@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T16:04:59.895564+00:00",
+  "total_collected": 191,
+  "after_filtering": 68,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (16)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (30)"
+  },
+  "items": [
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T03:08:58+00:00",
+      "excerpt": "",
+      "popularity": 246,
+      "category": "AI Tools",
+      "score": 65,
+      "reasons": [
+        "Matches ai tools terms: ai, cloudflare",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 246"
+      ]
+    },
+    {
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As\u2026",
+      "category": "AI Tools",
+      "score": 64,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "source": "GitHub Blog",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 63,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "source": "Simon Willison",
+      "published_at": "2026-11-30T19:57:27+00:00",
+      "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "category": "AI Tools",
+      "score": 58,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "source": "Hacker News",
+      "published_at": "2026-11-30T19:48:01+00:00",
+      "excerpt": "",
+      "popularity": 549,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 549"
+      ]
+    },
+    {
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api",
+      "source": "Hacker News",
+      "published_at": "2026-12-01T08:51:47+00:00",
+      "excerpt": "",
+      "popularity": 411,
+      "category": "Technology",
+      "score": 57,
+      "reasons": [
+        "Matches technology terms: inference",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 411"
+      ]
+    },
+    {
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "url": "https://adventofcve.com/",
+      "source": "Lobsters",
+      "published_at": "2026-12-01T09:14:30+00:00",
+      "excerpt": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes, etc.), AI infrastructure (Ollama, model proxies), and \"Signal vs. Noise\" (real-world scanner triage like enterprise RPM backports or unreachable kernel modules). Day 00 (Warm-Up) and Day 01 (Shellshock) ",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "source": "GitHub Blog",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "excerpt": "More repositories are opening a private channel for vulnerability reports\u2014and researchers are using it at record scale. Here\u2019s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .",
+      "category": "Discoveries",
+      "score": 52,
+      "reasons": [
+        "Matches discoveries terms: open source, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code H",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: codex, claude, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"\u5927\u9053\u81f3\u7b80\" \u4e2d\u6587 | English \u6b64\u5f00\u6e90\u9879\u76ee\u65e8\u5728\u5b8c\u5168\u4ece 0 \u5f00\u59cb\uff0c\u4ec5\u7528 3 \u5757\u94b1\u6210\u672c\u4e0e 2 \u5c0f\u65f6\u8bad\u7ec3\u65f6\u95f4\uff0c\u5373\u53ef\u8bad\u7ec3\u51fa\u89c4\u6a21\u7ea6\u4e3a 64M \u7684\u8d85\u5c0f\u8bed\u8a00\u6a21\u578b MiniMind\u3002 MiniMind \u7cfb\u5217\u6781\u5176\u8f7b\u91cf\uff0c\u4e3b\u7ebf\u6700\u5c0f\u7248\u672c\u4f53\u79ef\u7ea6\u4e3a GPT-3 \u7684 $\\frac{1}{2700}$\uff0c\u529b\u6c42\u8ba9\u666e\u901a\u4e2a\u4eba GPU \u4e5f\u80fd\u5feb\u901f\u5b8c\u6210\u8bad\u7ec3\u4e0e\u590d\u73b0\u3002 \u9879\u76ee\u540c\u65f6\u5f00\u6e90\u4e86\u5927\u6a21\u578b\u7684\u6781\u7b80\u7ed3\u6784\u4e0e\u5b8c\u6574\u8bad\u7ec3\u94fe\u8def\uff0c\u8986\u76d6 MoE\u3001\u6570\u636e\u6e05\u6d17\u3001\u9884\u8bad\u7ec3\uff08Pretrain\uff09\u3001\u76d1\u7763\u5fae\u8c03\uff08SFT\uff09\u3001LoRA\u3001RLHF\uff08DPO\uff09\u3001RLAIF\uff08PPO / GRPO / CISPO\uff09\u3001Tool Use\u3001Agentic RL\u3001\u81ea\u9002\u5e94\u601d\u8003\u4e0e\u6a21\u578b\u84b8\u998f\u7b49\u5168\u8fc7\u7a0b\u4ee3\u7801\u3002 MiniMind \u540c\u65f6\u62d3\u5c55\u4e86\u89c6\u89c9\u6a21\u6001\u6a21\u578b MiniMind-V \u3001\u591a\u6a21\u6001 Omni \u6a21\u578b MiniMind-O \u3001\u6269\u6563\u8bed\u8a00\u6a21\u578b\uff08MiniMind-dLM\uff09\u3001\u7ebf\u6027\u6a21\u578b\uff08MiniM",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.dev An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 52 diagram types. No shadows. No Mermaid slop. Website \u00b7 Gallery \u00b7 Changelog Install \u00b7 What it makes \u00b7 Quickstart \u00b7 Match your brand \u00b7 Import \u00b7 Export \u00b7 Contributing npx skills add cathrynlavery/diagram-desig",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T16:01:24+00:00",
+      "excerpt": "Google is expanding its \u2018Favorites\u2019 feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "excerpt": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "YouTube launches year-end recaps for videos and music",
+      "url": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music",
+      "source": "TechCrunch",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "excerpt": "The YouTube Recap features up to 13 cards highlighting users\u2019 viewing habits and interests, including their daily activity patterns and most-watched topics.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.\u2026",
+      "category": "AI Tools",
+      "score": 49,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed\u2026",
+      "category": "AI Tools",
+      "score": 49,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "A design for a mechanical computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-01T14:34:46+00:00",
+      "excerpt": "Comments",
+      "category": "Discoveries",
+      "score": 39,
+      "reasons": [
+        "Matches discoveries terms: design",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-01T14:00:01+00:00",
+      "excerpt": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson\u2019s novel Neuromancer gave us language like \u201ccyberspace\u201d and \u201cjacking in\u201d to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-mon",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
