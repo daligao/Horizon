@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T21:33:59.523418+00:00",
-  "total_collected": 188,
-  "after_filtering": 66,
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:05:20.084903+00:00",
+  "total_collected": 191,
+  "after_filtering": 76,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -12,107 +12,81 @@
     "MIT Technology Review": "ok (10)",
     "IEEE Spectrum": "ok (30)",
     "TechCrunch": "ok (20)",
-    "Hacker News": "ok (27)"
+    "Hacker News": "ok (30)"
   },
   "items": [
     {
-      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-      "source": "Hacker News",
-      "published_at": "2026-12-02T15:41:51+00:00",
-      "excerpt": "",
-      "popularity": 186,
-      "category": "Technology",
-      "score": 62,
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "source": "Simon Willison",
+      "published_at": "2026-12-03T05:06:41+00:00",
+      "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. \u2014 Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr",
+      "category": "AI Tools",
+      "score": 65,
       "reasons": [
-        "Matches technology terms: space, datacenter",
+        "Matches ai tools terms: ai, openai, cloudflare",
         "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 186"
-      ]
-    },
-    {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "source": "TechCrunch",
-      "published_at": "2026-12-02T14:00:00+00:00",
-      "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "category": "AI Tools",
-      "score": 61,
-      "reasons": [
-        "Matches ai tools terms: ai, claude",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "source": "Hacker News",
-      "published_at": "2026-12-02T20:28:54+00:00",
-      "excerpt": "",
-      "popularity": 131,
-      "category": "AI Tools",
-      "score": 59,
-      "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 131"
-      ]
-    },
-    {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "source": "TechCrunch",
-      "published_at": "2026-12-02T14:35:00+00:00",
-      "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "category": "AI Tools",
-      "score": 57,
-      "reasons": [
-        "Matches ai tools terms: ai, openai, agent",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents",
-      "source": "TechCrunch",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "excerpt": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T12:26:38+00:00",
+      "excerpt": "",
+      "popularity": 744,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches ai tools terms: ai, openai, agent",
-        "Published in the last 30 hours"
+        "Matches ai tools terms: cloudflare",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 744"
       ]
     },
     {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T18:29:02+00:00",
+      "excerpt": "",
+      "popularity": 280,
+      "category": "AI Tools",
+      "score": 56,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 280"
+      ]
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
       "source": "MIT Technology Review",
-      "published_at": "2026-12-01T12:00:00+00:00",
-      "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As\u2026",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint\u2026",
       "category": "AI Tools",
-      "score": 54,
+      "score": 53,
       "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Published this week",
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
         "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "source": "GitHub Blog",
-      "published_at": "2026-12-02T18:30:34+00:00",
-      "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,\u2026",
       "category": "AI Tools",
-      "score": 52,
+      "score": 53,
       "reasons": [
-        "Matches ai tools terms: ai, github",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
       ]
     },
     {
@@ -146,12 +120,98 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.dev An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 52 diagram types. No shadows. No Mermaid slop. Website \u00b7 Gallery \u00b7 Changelog Install \u00b7 What it makes \u00b7 Quickstart \u00b7 Match your brand \u00b7 Import \u00b7 Export \u00b7 Contributing npx skills add cathrynlavery/diagram-desig",
+      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.dev An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop. Website \u00b7 Gallery \u00b7 Changelog Install \u00b7 What it makes \u00b7 Quickstart \u00b7 Match your brand \u00b7 Import \u00b7 Export \u00b7 Contributing npx skills add cathrynlavery/diagram-desig",
       "category": "AI Tools",
       "score": 52,
       "reasons": [
         "Matches ai tools terms: ai, codex, claude",
         "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "source": "TechCrunch",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+      "source": "TechCrunch",
+      "published_at": "2026-12-03T21:43:28+00:00",
+      "excerpt": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: revenue",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "source": "TechCrunch",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T20:30:54+00:00",
+      "excerpt": "",
+      "popularity": 161,
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: deepseek",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 161"
+      ]
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
+      "source": "Simon Willison",
+      "published_at": "2026-12-03T23:59:21+00:00",
+      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without",
+      "category": "Indie Business",
+      "score": 43,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-02T18:30:34+00:00",
+      "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 42,
+      "reasons": [
+        "Matches ai tools terms: ai, github",
+        "Trusted specialist source",
+        "Published this week"
       ]
     },
     {
@@ -161,37 +221,21 @@
       "published_at": "2026-12-02T16:56:36+00:00",
       "excerpt": "Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
       "category": "AI Tools",
-      "score": 50,
+      "score": 40,
       "reasons": [
         "Matches ai tools terms: ai, agent",
         "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Published this week"
       ]
     },
     {
-      "title": "Fortnite is now available on Linux through Proton",
-      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-      "source": "Hacker News",
-      "published_at": "2026-12-02T17:42:25+00:00",
-      "excerpt": "",
-      "popularity": 138,
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "The Pragmatic Engineer",
+      "published_at": "2026-12-03T17:20:57+00:00",
+      "excerpt": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
       "category": "AI Tools",
-      "score": 48,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 138"
-      ]
-    },
-    {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
-      "source": "Simon Willison",
-      "published_at": "2026-12-01T23:59:01+00:00",
-      "excerpt": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. Y",
-      "category": "AI Tools",
-      "score": 43,
+      "score": 39,
       "reasons": [
         "Matches ai tools terms: ai",
         "Trusted specialist source",
@@ -199,13 +243,41 @@
       ]
     },
     {
-      "title": "datasette 1.0a46",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette-2",
-      "source": "Simon Willison",
-      "published_at": "2026-12-01T23:08:10+00:00",
-      "excerpt": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Lobsters",
+      "published_at": "2026-12-03T18:37:43+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-02T22:25:01+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
+      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
+      "source": "Lobsters",
+      "published_at": "2026-12-03T18:47:42+00:00",
+      "excerpt": "Comments",
       "category": "Discoveries",
-      "score": 43,
+      "score": 39,
       "reasons": [
         "Matches discoveries terms: database",
         "Trusted specialist source",
@@ -213,84 +285,16 @@
       ]
     },
     {
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "source": "Simon Willison",
-      "published_at": "2026-12-01T20:48:54+00:00",
-      "excerpt": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public i",
-      "category": "Technology",
-      "score": 43,
-      "reasons": [
-        "Matches technology terms: space",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Inside Ramp's AI Transformation",
-      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
-      "source": "The Pragmatic Engineer",
-      "published_at": "2026-12-01T16:17:11+00:00",
-      "excerpt": "Overview of seven key decisions that turned a finance company \u201cAI-native\u201d within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-03T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly,\u2026",
       "category": "AI Tools",
-      "score": 39,
+      "score": 38,
       "reasons": [
         "Matches ai tools terms: ai",
-        "Trusted specialist source",
         "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Shokado GPU Compiler Infrastructure",
-      "url": "https://shokado.org/",
-      "source": "Lobsters",
-      "published_at": "2026-12-02T05:03:47+00:00",
-      "excerpt": "Comments",
-      "category": "Technology",
-      "score": 39,
-      "reasons": [
-        "Matches technology terms: gpu",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-01T15:00:00+00:00",
-      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable\u2014perfect for mathematical logic, spreadsheets, and database management. But today\u2019s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.\u2026",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Published this week"
-      ]
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-01T13:00:00+00:00",
-      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed\u2026",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Published this week"
-      ]
-    },
-    {
-      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
-      "url": "https://spectrum.ieee.org/glenn-zorpette-retires",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-01T14:00:01+00:00",
-      "excerpt": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson\u2019s novel Neuromancer gave us language like \u201ccyberspace\u201d and \u201cjacking in\u201d to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-mon",
-      "category": "AI Tools",
-      "score": 28,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published this week"
       ]
     }
   ]

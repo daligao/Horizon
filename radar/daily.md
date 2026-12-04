@@ -1,34 +1,48 @@
-# Horizon Daily Radar — 2026-12-02
+# Horizon Daily Radar — 2026-12-04
 
-Collected: 188 · After filtering: 66 · Selected: 20
+Collected: 191 · After filtering: 76 · Selected: 20
 
 Rules-only ranking; no AI summary or external AI service was used.
 
+## Indie Business
+
+### [Vibe-coding startups look to advertising for growth, but spam risks loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom) — 50/100
+Source: TechCrunch · Published: 2026-12-03T22:22:38+00:00
+Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b) — 50/100
+Source: TechCrunch · Published: 2026-12-03T21:43:28+00:00
+Reason: Matches indie business terms: revenue; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling) — 50/100
+Source: TechCrunch · Published: 2026-12-03T19:52:11+00:00
+Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry) — 43/100
+Source: Simon Willison · Published: 2026-12-03T23:59:21+00:00
+Reason: Matches indie business terms: launch; Trusted specialist source; Published in the last 30 hours
+
 ## AI Tools
 
-### [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time) — 61/100
-Source: TechCrunch · Published: 2026-12-02T14:00:00+00:00
-Reason: Matches ai tools terms: ai, claude; Published in the last 30 hours; Includes concrete operating or outcome data
+### [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince) — 65/100
+Source: Simon Willison · Published: 2026-12-03T05:06:41+00:00
+Reason: Matches ai tools terms: ai, openai, cloudflare; Trusted specialist source; Published in the last 30 hours
 
-### [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) — 59/100
-Source: Hacker News · Published: 2026-12-02T20:28:54+00:00
-Reason: Matches ai tools terms: ai, openai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 131
+### [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap) — 57/100
+Source: Hacker News · Published: 2026-12-03T12:26:38+00:00
+Reason: Matches ai tools terms: cloudflare; Trusted specialist source; Published in the last 30 hours; Hacker News score: 744
 
-### [OpenAI rolls out Dots agent to ChatGPT Plus](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus) — 57/100
-Source: TechCrunch · Published: 2026-12-02T14:35:00+00:00
-Reason: Matches ai tools terms: ai, openai, agent; Published in the last 30 hours
+### [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) — 56/100
+Source: Hacker News · Published: 2026-12-03T18:29:02+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 280
 
-### [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents) — 57/100
-Source: TechCrunch · Published: 2026-12-02T13:00:00+00:00
-Reason: Matches ai tools terms: ai, openai, agent; Published in the last 30 hours
+### [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale) — 53/100
+Source: MIT Technology Review · Published: 2026-12-03T14:00:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization) — 54/100
-Source: MIT Technology Review · Published: 2026-12-01T12:00:00+00:00
-Reason: Matches ai tools terms: ai, agent; Published this week; Includes concrete operating or outcome data
-
-### [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code) — 52/100
-Source: GitHub Blog · Published: 2026-12-02T18:30:34+00:00
-Reason: Matches ai tools terms: ai, github; Trusted specialist source; Published in the last 30 hours
+### [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work) — 53/100
+Source: MIT Technology Review · Published: 2026-12-03T14:00:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
 
 ### [obra/superpowers](https://github.com/obra/superpowers) — 52/100
 Source: GitHub Trending · Published: Unknown
@@ -42,50 +56,36 @@ Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [How Ramp builds with AI](https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai) — 50/100
+### [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) — 50/100
+Source: Hacker News · Published: 2026-12-03T20:30:54+00:00
+Reason: Matches ai tools terms: deepseek; Trusted specialist source; Published in the last 30 hours; Hacker News score: 161
+
+### [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code) — 42/100
+Source: GitHub Blog · Published: 2026-12-02T18:30:34+00:00
+Reason: Matches ai tools terms: ai, github; Trusted specialist source; Published this week
+
+### [How Ramp builds with AI](https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai) — 40/100
 Source: The Pragmatic Engineer · Published: 2026-12-02T16:56:36+00:00
-Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published this week
 
-### [Fortnite is now available on Linux through Proton](https://twitter.com/FortniteStatus/status/2128130519758234032) — 48/100
-Source: Hacker News · Published: 2026-12-02T17:42:25+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 138
-
-### [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1) — 43/100
-Source: Simon Willison · Published: 2026-12-01T23:59:01+00:00
+### [The Pulse: new gig offers devs $150-$250p/h to train AI models](https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150) — 39/100
+Source: The Pragmatic Engineer · Published: 2026-12-03T17:20:57+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Inside Ramp's AI Transformation](https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation) — 39/100
-Source: The Pragmatic Engineer · Published: 2026-12-01T16:17:11+00:00
+### [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) — 39/100
+Source: Lobsters · Published: 2026-12-03T18:37:43+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Building the next cognitive network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network) — 39/100
-Source: MIT Technology Review · Published: 2026-12-01T15:00:00+00:00
-Reason: Matches ai tools terms: ai, agent; Published this week
+### [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — 39/100
+Source: Lobsters · Published: 2026-12-02T22:25:01+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Securing the enterprise with AI detection and response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response) — 39/100
-Source: MIT Technology Review · Published: 2026-12-01T13:00:00+00:00
-Reason: Matches ai tools terms: ai, agent; Published this week
-
-### [Glenn Zorpette: The Editor Who Went to See for Himself](https://spectrum.ieee.org/glenn-zorpette-retires) — 28/100
-Source: IEEE Spectrum · Published: 2026-12-01T14:00:01+00:00
-Reason: Matches ai tools terms: ai; Published this week
-
-## Technology
-
-### [Nvidia Partners with SpaceX to Launch Datacenters into Space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) — 62/100
-Source: Hacker News · Published: 2026-12-02T15:41:51+00:00
-Reason: Matches technology terms: space, datacenter; Trusted specialist source; Published in the last 30 hours; Hacker News score: 186
-
-### [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces) — 43/100
-Source: Simon Willison · Published: 2026-12-01T20:48:54+00:00
-Reason: Matches technology terms: space; Trusted specialist source; Published in the last 30 hours
-
-### [Shokado GPU Compiler Infrastructure](https://shokado.org/) — 39/100
-Source: Lobsters · Published: 2026-12-02T05:03:47+00:00
-Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
+### [The Download: A renewables power couple and encryption alarm bells](https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears) — 38/100
+Source: MIT Technology Review · Published: 2026-12-03T13:10:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Discoveries
 
-### [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2) — 43/100
-Source: Simon Willison · Published: 2026-12-01T23:08:10+00:00
+### [Interview with Dov Alperin from Materialize on (streaming) databases](https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1) — 39/100
+Source: Lobsters · Published: 2026-12-03T18:47:42+00:00
 Reason: Matches discoveries terms: database; Trusted specialist source; Published in the last 30 hours
