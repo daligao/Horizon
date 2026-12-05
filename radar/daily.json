@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T01:05:20.084903+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:46:01.317012+00:00",
   "total_collected": 191,
-  "after_filtering": 76,
+  "after_filtering": 64,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -16,77 +16,93 @@
   },
   "items": [
     {
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november",
       "source": "Simon Willison",
-      "published_at": "2026-12-03T05:06:41+00:00",
-      "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it\u2019s a big deal. No, we can\u2019t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. \u2014 Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr",
+      "published_at": "2026-12-04T18:48:52+00:00",
+      "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o",
       "category": "AI Tools",
-      "score": 65,
+      "score": 74,
       "reasons": [
-        "Matches ai tools terms: ai, openai, cloudflare",
+        "Matches ai tools terms: ai, llm, claude",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc",
       "source": "Hacker News",
-      "published_at": "2026-12-03T12:26:38+00:00",
+      "published_at": "2026-12-05T00:32:42+00:00",
       "excerpt": "",
-      "popularity": 744,
+      "popularity": 491,
       "category": "AI Tools",
-      "score": 57,
+      "score": 68,
       "reasons": [
-        "Matches ai tools terms: cloudflare",
+        "Matches ai tools terms: ai, openai",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 744"
+        "Hacker News score: 491"
       ]
     },
     {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T18:29:02+00:00",
-      "excerpt": "",
-      "popularity": 280,
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "source": "TechCrunch",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "category": "AI Tools",
-      "score": 56,
+      "score": 61,
       "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 280"
-      ]
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint\u2026",
-      "category": "AI Tools",
-      "score": 53,
-      "reasons": [
-        "Matches ai tools terms: ai",
+        "Matches ai tools terms: ai, openai",
         "Published in the last 30 hours",
         "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,\u2026",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:56:13+00:00",
+      "excerpt": "",
+      "popularity": 172,
       "category": "AI Tools",
-      "score": 53,
+      "score": 61,
       "reasons": [
-        "Matches ai tools terms: ai",
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
         "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
+        "Hacker News score: 172"
+      ]
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:01:24+00:00",
+      "excerpt": "",
+      "popularity": 170,
+      "category": "AI Tools",
+      "score": 61,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 170"
+      ]
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python",
+      "source": "Simon Willison",
+      "published_at": "2026-12-04T23:54:46+00:00",
+      "excerpt": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -129,113 +145,52 @@
       ]
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-      "source": "TechCrunch",
-      "published_at": "2026-12-03T22:22:38+00:00",
-      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "category": "Indie Business",
-      "score": 50,
-      "reasons": [
-        "Matches indie business terms: customers",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
-      "source": "TechCrunch",
-      "published_at": "2026-12-03T21:43:28+00:00",
-      "excerpt": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-      "category": "Indie Business",
-      "score": 50,
-      "reasons": [
-        "Matches indie business terms: revenue",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-      "source": "TechCrunch",
-      "published_at": "2026-12-03T19:52:11+00:00",
-      "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "category": "Indie Business",
-      "score": 50,
-      "reasons": [
-        "Matches indie business terms: customers",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "Hacker News",
-      "published_at": "2026-12-03T20:30:54+00:00",
-      "excerpt": "",
-      "popularity": 161,
+      "title": "Anthropic\u2019s Claude Still Falls for Old Jailbreak Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-04T14:00:01+00:00",
+      "excerpt": "Last month, I was watching news of Anthropic\u2019s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it\u2019s paid the same amount of attention to security issues with its",
       "category": "AI Tools",
-      "score": 50,
+      "score": 49,
       "reasons": [
-        "Matches ai tools terms: deepseek",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 161"
-      ]
-    },
-    {
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "source": "Simon Willison",
-      "published_at": "2026-12-03T23:59:21+00:00",
-      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without",
-      "category": "Indie Business",
-      "score": 43,
-      "reasons": [
-        "Matches indie business terms: launch",
-        "Trusted specialist source",
+        "Matches ai tools terms: ai, claude",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-      "source": "GitHub Blog",
-      "published_at": "2026-12-02T18:30:34+00:00",
-      "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog .",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "source": "TechCrunch",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
       "category": "AI Tools",
-      "score": 42,
+      "score": 46,
       "reasons": [
-        "Matches ai tools terms: ai, github",
-        "Trusted specialist source",
-        "Published this week"
+        "Matches ai tools terms: ai, openai",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "How Ramp builds with AI",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-      "source": "The Pragmatic Engineer",
-      "published_at": "2026-12-02T16:56:36+00:00",
-      "excerpt": "Ramp\u2019s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "source": "TechCrunch",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "category": "AI Tools",
-      "score": 40,
+      "score": 46,
       "reasons": [
         "Matches ai tools terms: ai, agent",
-        "Trusted specialist source",
-        "Published this week"
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-      "source": "The Pragmatic Engineer",
-      "published_at": "2026-12-03T17:20:57+00:00",
-      "excerpt": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
+      "source": "Simon Willison",
+      "published_at": "2026-12-05T06:14:18+00:00",
+      "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don\u2019t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start sha",
       "category": "AI Tools",
-      "score": 39,
+      "score": 43,
       "reasons": [
         "Matches ai tools terms: ai",
         "Trusted specialist source",
@@ -243,53 +198,51 @@
       ]
     },
     {
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
       "source": "Lobsters",
-      "published_at": "2026-12-03T18:37:43+00:00",
+      "published_at": "2026-12-04T20:34:00+00:00",
       "excerpt": "Comments",
       "category": "AI Tools",
       "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai",
+        "Matches ai tools terms: github",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "source": "Lobsters",
-      "published_at": "2026-12-02T22:25:01+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-      "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-      "source": "Lobsters",
-      "published_at": "2026-12-03T18:47:42+00:00",
-      "excerpt": "Comments",
-      "category": "Discoveries",
-      "score": 39,
-      "reasons": [
-        "Matches discoveries terms: database",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears",
+      "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry",
       "source": "MIT Technology Review",
-      "published_at": "2026-12-03T13:10:00+00:00",
-      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s. I\u2019m thinking peanut butter and jelly,\u2026",
+      "published_at": "2026-12-04T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "excerpt": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-04T10:00:00+00:00",
+      "excerpt": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth\u2019s wispy atmosphere and use it\u2026",
       "category": "AI Tools",
       "score": 38,
       "reasons": [
