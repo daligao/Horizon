@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T07:32:36.311653+00:00",
-  "total_collected": 191,
-  "after_filtering": 55,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:10:55.313446+00:00",
+  "total_collected": 186,
+  "after_filtering": 42,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
-    "GitHub Trending": "ok (16)",
+    "GitHub Trending": "ok (11)",
     "The Pragmatic Engineer": "ok (20)",
     "Lobsters": "ok (25)",
     "MIT Technology Review": "ok (10)",
@@ -22,140 +22,182 @@
       "published_at": "2026-12-05T23:12:52+00:00",
       "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin th",
       "category": "AI Tools",
-      "score": 74,
+      "score": 64,
       "reasons": [
         "Matches ai tools terms: ai, llm, openai",
         "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Published this week"
       ]
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "Hacker News",
-      "published_at": "2026-12-05T17:22:31+00:00",
+      "published_at": "2026-12-06T13:36:11+00:00",
       "excerpt": "",
-      "popularity": 1060,
-      "category": "AI Tools",
-      "score": 68,
-      "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 1060"
-      ]
-    },
-    {
-      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T00:06:27+00:00",
-      "excerpt": "",
-      "popularity": 56,
-      "category": "AI Tools",
-      "score": 66,
-      "reasons": [
-        "Matches ai tools terms: ai, claude, agent",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 56"
-      ]
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe",
-      "source": "Hacker News",
-      "published_at": "2026-12-05T15:38:36+00:00",
-      "excerpt": "",
-      "popularity": 381,
+      "popularity": 917,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches ai tools terms: agent",
+        "Matches ai tools terms: llm",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 381"
+        "Hacker News score: 917"
       ]
     },
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T22:53:09+00:00",
+      "excerpt": "",
+      "popularity": 351,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 351"
+      ]
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T20:29:13+00:00",
+      "excerpt": "",
+      "popularity": 291,
+      "category": "AI Tools",
+      "score": 56,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 291"
+      ]
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T05:33:18+00:00",
+      "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-head",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: llm, claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Chrome DevTools for coding agents https://developer.chrome.com/docs/devtools/agents Chrome DevTools for agents Chrome DevTools for agents ( chrome-devtools-mcp ) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a CLI . Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and performance analysis. T",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, claude, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "source": "TechCrunch",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
       "source": "Simon Willison",
       "published_at": "2026-12-05T23:57:34+00:00",
-      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
+      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
       "category": "AI Tools",
-      "score": 54,
+      "score": 44,
       "reasons": [
         "Matches ai tools terms: ai, agent",
         "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Published this week"
       ]
     },
     {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "source": "Simon Willison",
-      "published_at": "2026-12-05T18:13:53+00:00",
-      "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public. [...] We strongly support the government\u2019s call\u2060 to speed up the move to post-quantum cryptography\u2014the new standards rely on different math princ",
-      "category": "AI Tools",
-      "score": 54,
-      "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code H",
+      "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one icm-architect An agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHu",
       "category": "AI Tools",
-      "score": 52,
+      "score": 43,
       "reasons": [
         "Matches ai tools terms: codex, claude, agent",
         "Trusted specialist source"
       ]
     },
     {
-      "title": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "\ud83e\udde0 \u4e24\u5c0f\u65f6\u4ece 0 \u8bad\u51fa\u4f60\u7684 64M \u5927\u6a21\u578b\u3002Train your own 64M LLM from scratch in 2 hours. https://jingyaogong.github.io/minimind \"\u5927\u9053\u81f3\u7b80\" \u4e2d\u6587 | English \u6b64\u5f00\u6e90\u9879\u76ee\u65e8\u5728\u5b8c\u5168\u4ece 0 \u5f00\u59cb\uff0c\u4ec5\u7528 3 \u5757\u94b1\u6210\u672c\u4e0e 2 \u5c0f\u65f6\u8bad\u7ec3\u65f6\u95f4\uff0c\u5373\u53ef\u8bad\u7ec3\u51fa\u89c4\u6a21\u7ea6\u4e3a 64M \u7684\u8d85\u5c0f\u8bed\u8a00\u6a21\u578b MiniMind\u3002 MiniMind \u7cfb\u5217\u6781\u5176\u8f7b\u91cf\uff0c\u4e3b\u7ebf\u6700\u5c0f\u7248\u672c\u4f53\u79ef\u7ea6\u4e3a GPT-3 \u7684 $\\frac{1}{2700}$\uff0c\u529b\u6c42\u8ba9\u666e\u901a\u4e2a\u4eba GPU \u4e5f\u80fd\u5feb\u901f\u5b8c\u6210\u8bad\u7ec3\u4e0e\u590d\u73b0\u3002 \u9879\u76ee\u540c\u65f6\u5f00\u6e90\u4e86\u5927\u6a21\u578b\u7684\u6781\u7b80\u7ed3\u6784\u4e0e\u5b8c\u6574\u8bad\u7ec3\u94fe\u8def\uff0c\u8986\u76d6 MoE\u3001\u6570\u636e\u6e05\u6d17\u3001\u9884\u8bad\u7ec3\uff08Pretrain\uff09\u3001\u76d1\u7763\u5fae\u8c03\uff08SFT\uff09\u3001LoRA\u3001RLHF\uff08DPO\uff09\u3001RLAIF\uff08PPO / GRPO / CISPO\uff09\u3001Tool Use\u3001Agentic RL\u3001\u81ea\u9002\u5e94\u601d\u8003\u4e0e\u6a21\u578b\u84b8\u998f\u7b49\u5168\u8fc7\u7a0b\u4ee3\u7801\u3002 MiniMind \u540c\u65f6\u62d3\u5c55\u4e86\u89c6\u89c9\u6a21\u6001\u6a21\u578b MiniMind-V \u3001\u591a\u6a21\u6001 Omni \u6a21\u578b MiniMind-O \u3001\u6269\u6563\u8bed\u8a00\u6a21\u578b\uff08MiniMind-dLM\uff09\u3001\u7ebf\u6027\u6a21\u578b\uff08MiniM",
+      "excerpt": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. https://unsloth.ai Unsloth is the first desktop app to run and train models. Features \u2022 Quickstart \u2022 Notebooks \u2022 Documentation \u26a1 Get started Download the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download Downl",
       "category": "AI Tools",
-      "score": 52,
+      "score": 43,
       "reasons": [
-        "Matches ai tools terms: ai, llm, agent",
+        "Matches ai tools terms: ai, llm, deepseek",
         "Trusted specialist source"
       ]
     },
     {
-      "title": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "source": "GitHub Trending",
-      "published_at": null,
-      "excerpt": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. https://diagramdesign.dev An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop. Website \u00b7 Gallery \u00b7 Changelog Install \u00b7 What it makes \u00b7 Quickstart \u00b7 Match your brand \u00b7 Import \u00b7 Export \u00b7 Contributing npx skills add cathrynlavery/diagram-desig",
-      "category": "AI Tools",
-      "score": 52,
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter",
+      "source": "Lobsters",
+      "published_at": "2026-12-06T15:03:52+00:00",
+      "excerpt": "Comments",
+      "category": "Technology",
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai, codex, claude",
-        "Trusted specialist source"
+        "Matches technology terms: gpu",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "source": "TechCrunch",
-      "published_at": "2026-12-05T00:14:47+00:00",
-      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "title": "Expert commentaries on AI-generated mathematical proofs",
+      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+      "source": "Lobsters",
+      "published_at": "2026-12-06T20:37:24+00:00",
+      "excerpt": "Comments",
       "category": "AI Tools",
-      "score": 51,
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Published this week",
-        "Includes concrete operating or outcome data"
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Programming Domain Warping: Water, Fire and everything in between",
+      "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+      "source": "Lobsters",
+      "published_at": "2026-12-06T12:24:28+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -165,63 +207,22 @@
       "published_at": "2026-12-05T20:22:40+00:00",
       "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "category": "AI Tools",
-      "score": 46,
+      "score": 36,
       "reasons": [
         "Matches ai tools terms: ai, openai",
-        "Published in the last 30 hours"
+        "Published this week"
       ]
     },
     {
-      "title": "Pebble\u2019s $75 ring puts AI agents at your fingertips",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
       "source": "TechCrunch",
-      "published_at": "2026-12-05T16:15:00+00:00",
-      "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "published_at": "2026-12-06T17:05:00+00:00",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "category": "AI Tools",
-      "score": 46,
-      "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
-      "source": "Lobsters",
-      "published_at": "2026-12-05T13:59:52+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
+      "score": 35,
       "reasons": [
         "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Why we fail to build software",
-      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
-      "source": "Lobsters",
-      "published_at": "2026-12-05T22:41:52+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "The Ups and Downs of Robot Sounds",
-      "url": "https://spectrum.ieee.org/robot-sounds",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-05T14:00:01+00:00",
-      "excerpt": "Some of the most beloved robots of science fiction don\u2019t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits , which we\u2019re exploring at my Social Haptics, Assistive Robotics, and Embo",
-      "category": "Technology",
-      "score": 38,
-      "reasons": [
-        "Matches technology terms: robot",
         "Published in the last 30 hours"
       ]
     }
