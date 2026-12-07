@@ -1,69 +1,71 @@
-# Horizon Daily Radar — 2026-12-06
+# Horizon Daily Radar — 2026-12-07
 
-Collected: 191 · After filtering: 55 · Selected: 15
+Collected: 186 · After filtering: 42 · Selected: 15
 
 Rules-only ranking; no AI summary or external AI service was used.
 
+## Indie Business
+
+### [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation) — 50/100
+Source: TechCrunch · Published: 2026-12-06T21:42:49+00:00
+Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
+
 ## AI Tools
 
-### [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm) — 74/100
+### [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm) — 64/100
 Source: Simon Willison · Published: 2026-12-05T23:12:52+00:00
-Reason: Matches ai tools terms: ai, llm, openai; Trusted specialist source; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, llm, openai; Trusted specialist source; Published this week
 
-### [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — 68/100
-Source: Hacker News · Published: 2026-12-05T17:22:31+00:00
-Reason: Matches ai tools terms: ai, openai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 1060
+### [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 57/100
+Source: Hacker News · Published: 2026-12-06T13:36:11+00:00
+Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours; Hacker News score: 917
 
-### [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog) — 66/100
-Source: Hacker News · Published: 2026-12-06T00:06:27+00:00
-Reason: Matches ai tools terms: ai, claude, agent; Trusted specialist source; Published in the last 30 hours; Hacker News score: 56
+### [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) — 57/100
+Source: Hacker News · Published: 2026-12-06T22:53:09+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 351
 
-### [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe) — 57/100
-Source: Hacker News · Published: 2026-12-05T15:38:36+00:00
-Reason: Matches ai tools terms: agent; Trusted specialist source; Published in the last 30 hours; Hacker News score: 381
+### [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06) — 56/100
+Source: Hacker News · Published: 2026-12-06T20:29:13+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 291
 
-### [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent) — 54/100
+### [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells) — 54/100
+Source: Simon Willison · Published: 2026-12-07T05:33:18+00:00
+Reason: Matches ai tools terms: llm, claude; Trusted specialist source; Published in the last 30 hours
+
+### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 52/100
+Source: GitHub Trending · Published: Unknown
+Reason: Matches ai tools terms: ai, claude, agent; Trusted specialist source
+
+### [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent) — 44/100
 Source: Simon Willison · Published: 2026-12-05T23:57:34+00:00
-Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published this week
 
-### [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic) — 54/100
-Source: Simon Willison · Published: 2026-12-05T18:13:53+00:00
-Reason: Matches ai tools terms: ai, openai; Trusted specialist source; Published in the last 30 hours
-
-### [obra/superpowers](https://github.com/obra/superpowers) — 52/100
+### [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 43/100
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: codex, claude, agent; Trusted specialist source
 
-### [jingyaogong/minimind](https://github.com/jingyaogong/minimind) — 52/100
+### [unslothai/unsloth](https://github.com/unslothai/unsloth) — 43/100
 Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
+Reason: Matches ai tools terms: ai, llm, deepseek; Trusted specialist source
 
-### [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — 52/100
-Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
+### [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf) — 39/100
+Source: Lobsters · Published: 2026-12-06T20:37:24+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b) — 51/100
-Source: TechCrunch · Published: 2026-12-05T00:14:47+00:00
-Reason: Matches ai tools terms: ai, openai; Published this week; Includes concrete operating or outcome data
+### [Programming Domain Warping: Water, Fire and everything in between](https://www.youtube.com/watch?v=AVTuFuE55Pg) — 39/100
+Source: Lobsters · Published: 2026-12-06T12:24:28+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat) — 46/100
+### [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat) — 36/100
 Source: TechCrunch · Published: 2026-12-05T20:22:40+00:00
-Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, openai; Published this week
 
-### [Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips) — 46/100
-Source: TechCrunch · Published: 2026-12-05T16:15:00+00:00
-Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
-
-### [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor) — 39/100
-Source: Lobsters · Published: 2026-12-05T13:59:52+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
-
-### [Why we fail to build software](https://www.youtube.com/watch?v=vwCx2FraWYg) — 39/100
-Source: Lobsters · Published: 2026-12-05T22:41:52+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
+### [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis) — 35/100
+Source: TechCrunch · Published: 2026-12-06T17:05:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Technology
 
-### [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds) — 38/100
-Source: IEEE Spectrum · Published: 2026-12-05T14:00:01+00:00
-Reason: Matches technology terms: robot; Published in the last 30 hours
+### [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter) — 39/100
+Source: Lobsters · Published: 2026-12-06T15:03:52+00:00
+Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
