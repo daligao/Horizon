@@ -1,44 +1,54 @@
-# Horizon Daily Radar — 2026-12-07
+# Horizon Daily Radar — 2026-12-08
 
-Collected: 186 · After filtering: 42 · Selected: 15
+Collected: 181 · After filtering: 53 · Selected: 20
 
 Rules-only ranking; no AI summary or external AI service was used.
 
-## Indie Business
-
-### [Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation) — 50/100
-Source: TechCrunch · Published: 2026-12-06T21:42:49+00:00
-Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
-
 ## AI Tools
 
-### [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm) — 64/100
-Source: Simon Willison · Published: 2026-12-05T23:12:52+00:00
-Reason: Matches ai tools terms: ai, llm, openai; Trusted specialist source; Published this week
+### [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm) — 65/100
+Source: Simon Willison · Published: 2026-12-07T23:57:32+00:00
+Reason: Matches ai tools terms: ai, llm, openai; Trusted specialist source; Published in the last 30 hours
 
-### [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 57/100
-Source: Hacker News · Published: 2026-12-06T13:36:11+00:00
-Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours; Hacker News score: 917
+### [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2) — 58/100
+Source: Simon Willison · Published: 2026-12-07T07:03:41+00:00
+Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) — 57/100
-Source: Hacker News · Published: 2026-12-06T22:53:09+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 351
+### [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries) — 57/100
+Source: TechCrunch · Published: 2026-12-07T23:21:34+00:00
+Reason: Matches ai tools terms: ai, agent, automation; Published in the last 30 hours
 
-### [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06) — 56/100
-Source: Hacker News · Published: 2026-12-06T20:29:13+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 291
+### [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up) — 57/100
+Source: TechCrunch · Published: 2026-12-07T21:23:35+00:00
+Reason: Matches ai tools terms: ai, llm, deepseek; Published in the last 30 hours
+
+### [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) — 57/100
+Source: Hacker News · Published: 2026-12-07T23:34:06+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 326
+
+### [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017) — 57/100
+Source: Hacker News · Published: 2026-12-07T11:35:17+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 556
 
 ### [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells) — 54/100
 Source: Simon Willison · Published: 2026-12-07T05:33:18+00:00
 Reason: Matches ai tools terms: llm, claude; Trusted specialist source; Published in the last 30 hours
 
+### [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost) — 52/100
+Source: GitHub Blog · Published: 2026-12-07T16:54:29+00:00
+Reason: Matches ai tools terms: agent, github; Trusted specialist source; Published in the last 30 hours
+
 ### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 52/100
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, claude, agent; Trusted specialist source
 
-### [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent) — 44/100
-Source: Simon Willison · Published: 2026-12-05T23:57:34+00:00
-Reason: Matches ai tools terms: ai, agent; Trusted specialist source; Published this week
+### [The Download: OpenAI’s chief scientist has an AI slowdown plan](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown) — 49/100
+Source: MIT Technology Review · Published: 2026-12-07T13:10:00+00:00
+Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
+
+### [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point) — 49/100
+Source: MIT Technology Review · Published: 2026-12-07T11:21:08+00:00
+Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
 
 ### [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — 43/100
 Source: GitHub Trending · Published: Unknown
@@ -48,24 +58,32 @@ Reason: Matches ai tools terms: codex, claude, agent; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, llm, deepseek; Trusted specialist source
 
-### [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf) — 39/100
-Source: Lobsters · Published: 2026-12-06T20:37:24+00:00
+### [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai) — 39/100
+Source: Lobsters · Published: 2026-12-07T13:32:28+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Programming Domain Warping: Water, Fire and everything in between](https://www.youtube.com/watch?v=AVTuFuE55Pg) — 39/100
-Source: Lobsters · Published: 2026-12-06T12:24:28+00:00
+### [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) — 39/100
+Source: Lobsters · Published: 2026-12-07T17:28:30+00:00
+Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours
+
+### [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html) — 39/100
+Source: Lobsters · Published: 2026-12-08T00:14:13+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat) — 36/100
-Source: TechCrunch · Published: 2026-12-05T20:22:40+00:00
-Reason: Matches ai tools terms: ai, openai; Published this week
+### [Why nostalgia and retro tech went mainstream this year](https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream) — 38/100
+Source: MIT Technology Review · Published: 2026-12-08T09:40:15+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
-### [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis) — 35/100
-Source: TechCrunch · Published: 2026-12-06T17:05:00+00:00
+### [Meet the Winners of the IEEE GenAI for Good Challenge](https://spectrum.ieee.org/2026-ieee-genai-for-good) — 38/100
+Source: IEEE Spectrum · Published: 2026-12-07T19:00:01+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Technology
 
-### [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter) — 39/100
-Source: Lobsters · Published: 2026-12-06T15:03:52+00:00
-Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
+### [LG’s battery business resumes partial production after cyberattack](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack) — 57/100
+Source: TechCrunch · Published: 2026-12-07T14:18:44+00:00
+Reason: Matches technology terms: manufacturing, energy, battery; Published in the last 30 hours
+
+### [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) — 57/100
+Source: Hacker News · Published: 2026-12-07T12:12:10+00:00
+Reason: Matches technology terms: space; Trusted specialist source; Published in the last 30 hours; Hacker News score: 358
