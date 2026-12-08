@@ -1,80 +1,134 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T08:10:55.313446+00:00",
-  "total_collected": 186,
-  "after_filtering": 42,
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:56:00.638002+00:00",
+  "total_collected": 181,
+  "after_filtering": 53,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
-    "GitHub Trending": "ok (11)",
+    "GitHub Trending": "ok (12)",
     "The Pragmatic Engineer": "ok (20)",
     "Lobsters": "ok (25)",
     "MIT Technology Review": "ok (10)",
     "IEEE Spectrum": "ok (30)",
     "TechCrunch": "ok (20)",
-    "Hacker News": "ok (30)"
+    "Hacker News": "ok (24)"
   },
   "items": [
     {
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
       "source": "Simon Willison",
-      "published_at": "2026-12-05T23:12:52+00:00",
-      "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin th",
+      "published_at": "2026-12-07T23:57:32+00:00",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available",
       "category": "AI Tools",
-      "score": 64,
+      "score": 65,
       "reasons": [
         "Matches ai tools terms: ai, llm, openai",
         "Trusted specialist source",
-        "Published this week"
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T13:36:11+00:00",
-      "excerpt": "",
-      "popularity": 917,
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "source": "Simon Willison",
+      "published_at": "2026-12-07T07:03:41+00:00",
+      "excerpt": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . It looks like this: Tags: llm , datasette",
       "category": "AI Tools",
-      "score": 57,
+      "score": 58,
       "reasons": [
         "Matches ai tools terms: llm",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 917"
+        "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-      "url": "https://twitter.com/game00dev/status/2129709935953076495",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T22:53:09+00:00",
-      "excerpt": "",
-      "popularity": 351,
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T23:21:34+00:00",
+      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches ai tools terms: claude",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 351"
+        "Matches ai tools terms: ai, agent, automation",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06",
-      "source": "Hacker News",
-      "published_at": "2026-12-06T20:29:13+00:00",
-      "excerpt": "",
-      "popularity": 291,
+      "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "category": "AI Tools",
-      "score": 56,
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, deepseek",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "LG\u2019s battery business resumes partial production after cyberattack",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack",
+      "source": "TechCrunch",
+      "published_at": "2026-12-07T14:18:44+00:00",
+      "excerpt": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "category": "Technology",
+      "score": 57,
+      "reasons": [
+        "Matches technology terms: manufacturing, energy, battery",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Alp\u00f6ge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T23:34:06+00:00",
+      "excerpt": "",
+      "popularity": 326,
+      "category": "AI Tools",
+      "score": 57,
       "reasons": [
         "Matches ai tools terms: ai",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 291"
+        "Hacker News score: 326"
+      ]
+    },
+    {
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T11:35:17+00:00",
+      "excerpt": "",
+      "popularity": 556,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 556"
+      ]
+    },
+    {
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "source": "Hacker News",
+      "published_at": "2026-12-07T12:12:10+00:00",
+      "excerpt": "",
+      "popularity": 358,
+      "category": "Technology",
+      "score": 57,
+      "reasons": [
+        "Matches technology terms: space",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 358"
       ]
     },
     {
@@ -87,6 +141,20 @@
       "score": 54,
       "reasons": [
         "Matches ai tools terms: llm, claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: agent, github",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
@@ -105,31 +173,29 @@
       ]
     },
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "source": "TechCrunch",
-      "published_at": "2026-12-06T21:42:49+00:00",
-      "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "category": "Indie Business",
-      "score": 50,
+      "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-07T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he\u2026",
+      "category": "AI Tools",
+      "score": 49,
       "reasons": [
-        "Matches indie business terms: customers",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
+        "Matches ai tools terms: ai, openai",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "source": "Simon Willison",
-      "published_at": "2026-12-05T23:57:34+00:00",
-      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
+      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-07T11:21:08+00:00",
+      "excerpt": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to systems that\u2026",
       "category": "AI Tools",
-      "score": 44,
+      "score": 49,
       "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Trusted specialist source",
-        "Published this week"
+        "Matches ai tools terms: ai, openai",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -159,24 +225,10 @@
       ]
     },
     {
-      "title": "For random numbers on the GPU, encrypt a counter",
-      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter",
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
       "source": "Lobsters",
-      "published_at": "2026-12-06T15:03:52+00:00",
-      "excerpt": "Comments",
-      "category": "Technology",
-      "score": 39,
-      "reasons": [
-        "Matches technology terms: gpu",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Expert commentaries on AI-generated mathematical proofs",
-      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
-      "source": "Lobsters",
-      "published_at": "2026-12-06T20:37:24+00:00",
+      "published_at": "2026-12-07T13:32:28+00:00",
       "excerpt": "Comments",
       "category": "AI Tools",
       "score": 39,
@@ -187,10 +239,24 @@
       ]
     },
     {
-      "title": "Programming Domain Warping: Water, Fire and everything in between",
-      "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
       "source": "Lobsters",
-      "published_at": "2026-12-06T12:24:28+00:00",
+      "published_at": "2026-12-07T17:28:30+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-08T00:14:13+00:00",
       "excerpt": "Comments",
       "category": "AI Tools",
       "score": 39,
@@ -201,26 +267,26 @@
       ]
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "source": "TechCrunch",
-      "published_at": "2026-12-05T20:22:40+00:00",
-      "excerpt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-08T09:40:15+00:00",
+      "excerpt": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose\u2026",
       "category": "AI Tools",
-      "score": 36,
+      "score": 38,
       "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Published this week"
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis",
-      "source": "TechCrunch",
-      "published_at": "2026-12-06T17:05:00+00:00",
-      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "title": "Meet the Winners of the IEEE GenAI for Good Challenge",
+      "url": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-07T19:00:01+00:00",
+      "excerpt": "People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world\u2019s problems ? That\u2019s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunication Union , pushes teams to build AI solutions to problems identified by the United Nations in three categories: agriculture, climate change, and health care. The inaugural GenAI for Good Challenge, d",
       "category": "AI Tools",
-      "score": 35,
+      "score": 38,
       "reasons": [
         "Matches ai tools terms: ai",
         "Published in the last 30 hours"
