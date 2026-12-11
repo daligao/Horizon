@@ -1,14 +1,8 @@
-# Horizon Daily Radar — 2026-12-10
+# Horizon Daily Radar — 2026-12-11
 
-Collected: 188 · After filtering: 68 · Selected: 20
+Collected: 187 · After filtering: 64 · Selected: 20
 
 Rules-only ranking; no AI summary or external AI service was used.
-
-## Indie Business
-
-### [Danish nonprofit Facebook alternative passed its two-year user goal in two days](https://maccus.fr/en/theta-danish-social-network) — 57/100
-Source: Hacker News · Published: 2026-12-10T11:14:54+00:00
-Reason: Matches indie business terms: profit; Trusted specialist source; Published in the last 30 hours; Hacker News score: 370
 
 ## AI Tools
 
@@ -16,76 +10,82 @@ Reason: Matches indie business terms: profit; Trusted specialist source; Publish
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source; Includes concrete operating or outcome data
 
-### [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug) — 57/100
-Source: Hacker News · Published: 2026-12-10T12:11:35+00:00
-Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours; Hacker News score: 1038
+### [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support) — 61/100
+Source: TechCrunch · Published: 2026-12-10T16:39:55+00:00
+Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta) — 57/100
-Source: Hacker News · Published: 2026-12-09T14:59:58+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 574
+### [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — 57/100
+Source: Hacker News · Published: 2026-12-11T12:28:05+00:00
+Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours; Hacker News score: 909
 
-### [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4) — 54/100
+### [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — 57/100
+Source: Hacker News · Published: 2026-12-11T05:00:21+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 764
+
+### [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) — 57/100
+Source: Hacker News · Published: 2026-12-11T01:58:35+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 369
+
+### [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights) — 53/100
+Source: IEEE Spectrum · Published: 2026-12-11T13:06:01+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — 52/100
+Source: GitHub Trending · Published: Unknown
+Reason: Matches ai tools terms: ai, claude, deepseek; Trusted specialist source
+
+### [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims) — 50/100
+Source: TechCrunch · Published: 2026-12-10T21:58:08+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
+
+### [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping) — 49/100
+Source: MIT Technology Review · Published: 2026-12-11T10:00:00+00:00
+Reason: Matches ai tools terms: ai, automation; Published in the last 30 hours
+
+### [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal) — 46/100
+Source: TechCrunch · Published: 2026-12-11T07:41:20+00:00
+Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
+
+### [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4) — 44/100
 Source: Simon Willison · Published: 2026-12-10T07:35:15+00:00
-Reason: Matches ai tools terms: ai, claude; Trusted specialist source; Published in the last 30 hours
+Reason: Matches ai tools terms: ai, claude; Trusted specialist source; Published this week
 
-### [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms) — 54/100
-Source: Simon Willison · Published: 2026-12-09T23:56:27+00:00
-Reason: Matches ai tools terms: llm, agent; Trusted specialist source; Published in the last 30 hours
+### [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson) — 43/100
+Source: Simon Willison · Published: 2026-12-11T08:30:19+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server) — 54/100
-Source: Simon Willison · Published: 2026-12-09T22:49:53+00:00
-Reason: Matches ai tools terms: ai, openai; Trusted specialist source; Published in the last 30 hours
-
-### [GitHub availability report: November 2026](https://blog.github.com/news-insights/company-news/github-availability-report-november-2026) — 52/100
-Source: GitHub Blog · Published: 2026-12-10T01:36:41+00:00
-Reason: Matches ai tools terms: ai, github; Trusted specialist source; Published in the last 30 hours
-
-### [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 52/100
-Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, claude, agent; Trusted specialist source
-
-### [ruvnet/ruflo](https://github.com/ruvnet/ruflo) — 52/100
-Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
-
-### [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track) — 49/100
-Source: MIT Technology Review · Published: 2026-12-09T14:54:05+00:00
-Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
-
-### [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months) — 46/100
-Source: TechCrunch · Published: 2026-12-09T19:11:23+00:00
-Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
-
-### [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger) — 46/100
-Source: TechCrunch · Published: 2026-12-09T17:50:19+00:00
-Reason: Matches ai tools terms: ai, agent; Published in the last 30 hours
-
-### [Creative coding from algoraves to quantum computing](https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing) — 41/100
-Source: GitHub Blog · Published: 2026-12-09T18:29:37+00:00
+### [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident) — 41/100
+Source: GitHub Blog · Published: 2026-12-10T22:01:44+00:00
 Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours
 
-### [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program) — 41/100
-Source: GitHub Blog · Published: 2026-12-09T17:01:50+00:00
-Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours
+### [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft) — 39/100
+Source: The Pragmatic Engineer · Published: 2026-12-10T17:36:16+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider) — 39/100
-Source: The Pragmatic Engineer · Published: 2026-12-09T16:27:02+00:00
+### [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html) — 39/100
+Source: Lobsters · Published: 2026-12-11T08:36:33+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
 ### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium) — 39/100
 Source: Lobsters · Published: 2026-12-10T13:34:29+00:00
 Reason: Matches ai tools terms: cloudflare; Trusted specialist source; Published in the last 30 hours
 
+### [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling) — 38/100
+Source: MIT Technology Review · Published: 2026-12-11T13:10:00+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
+
 ### [The Download: An AI doomsday forecast and the end of gas stations](https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs) — 38/100
 Source: MIT Technology Review · Published: 2026-12-10T13:10:00+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
-### [The EV transition is coming. What happens to gas stations?](https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing) — 38/100
-Source: MIT Technology Review · Published: 2026-12-10T11:00:00+00:00
-Reason: Matches ai tools terms: ai; Published in the last 30 hours
-
 ## Technology
 
-### [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) — 39/100
-Source: Lobsters · Published: 2026-12-10T09:30:05+00:00
-Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
+### [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 32/100
+Source: GitHub Trending · Published: Unknown
+Reason: Matches technology terms: gpu, inference; Trusted specialist source
+
+## Discoveries
+
+### [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations) — 43/100
+Source: Simon Willison · Published: 2026-12-10T23:29:13+00:00
+Reason: Matches discoveries terms: database; Trusted specialist source; Published in the last 30 hours
