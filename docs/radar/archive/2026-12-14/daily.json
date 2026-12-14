@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:04:36.752100+00:00",
+  "total_collected": 185,
+  "after_filtering": 42,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (12)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (28)"
+  },
+  "items": [
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T11:52:31+00:00",
+      "excerpt": "",
+      "popularity": 599,
+      "category": "Discoveries",
+      "score": 68,
+      "reasons": [
+        "Matches discoveries terms: open source, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 599"
+      ]
+    },
+    {
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 38K GitHub stars \u00b7 1.1M npm downloads (re",
+      "category": "AI Tools",
+      "score": 67,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "PainterEngine",
+      "url": "https://www.painterengine.com/",
+      "source": "Lobsters",
+      "published_at": "2026-12-13T13:46:15+00:00",
+      "excerpt": "https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md : english tutorial Comments",
+      "category": "AI Tools",
+      "score": 65,
+      "reasons": [
+        "Matches ai tools terms: ai, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "source": "TechCrunch",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "category": "AI Tools",
+      "score": 61,
+      "reasons": [
+        "Matches ai tools terms: ai, claude",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. https://ponytail.dev Ponytail He says nothing. He writes one line. It works. Ponytail 5: rebuilt from the ground up. -53% code \u00b7 -41% time \u00b7 -26% cost \u00b7 -45% tokens And yet: 98% of risky logic ships with a test. Without Ponytail: 68%. Benchmarked in Claude Code, the same agent with and without the skill: 39 tasks including a real FastAPI + React repo, Opus 5.5, 5 runs each. Details . Esp",
+      "category": "AI Tools",
+      "score": 58,
+      "reasons": [
+        "Matches ai tools terms: ai, claude, agent",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T23:31:19+00:00",
+      "excerpt": "",
+      "popularity": 541,
+      "category": "Discoveries",
+      "score": 57,
+      "reasons": [
+        "Matches discoveries terms: open source",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 541"
+      ]
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T12:40:17+00:00",
+      "excerpt": "",
+      "popularity": 425,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: deepseek",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 425"
+      ]
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "source": "Simon Willison",
+      "published_at": "2026-12-13T23:45:15+00:00",
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": "Simon Willison",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability h",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, cloudflare",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+      "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos",
+      "source": "Lobsters",
+      "published_at": "2026-12-13T23:25:25+00:00",
+      "excerpt": "Comments",
+      "category": "Indie Business",
+      "score": 39,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-14T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "source": "TechCrunch",
+      "published_at": "2026-12-13T21:51:05+00:00",
+      "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "category": "Indie Business",
+      "score": 35,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it\u2019s \u2018just the tip of the iceberg\u2019",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+      "source": "TechCrunch",
+      "published_at": "2026-12-13T18:46:34+00:00",
+      "excerpt": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "category": "Technology",
+      "score": 35,
+      "reasons": [
+        "Matches technology terms: chip",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}

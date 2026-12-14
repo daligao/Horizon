@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T13:28:06.820402+00:00",
-  "total_collected": 186,
-  "after_filtering": 38,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:04:36.752100+00:00",
+  "total_collected": 185,
+  "after_filtering": 42,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -12,15 +12,31 @@
     "MIT Technology Review": "ok (10)",
     "IEEE Spectrum": "ok (30)",
     "TechCrunch": "ok (20)",
-    "Hacker News": "ok (29)"
+    "Hacker News": "ok (28)"
   },
   "items": [
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T11:52:31+00:00",
+      "excerpt": "",
+      "popularity": 599,
+      "category": "Discoveries",
+      "score": 68,
+      "reasons": [
+        "Matches discoveries terms: open source, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 599"
+      ]
+    },
     {
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 37K GitHub stars \u00b7 1.1M npm downloads (re",
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 38K GitHub stars \u00b7 1.1M npm downloads (re",
       "category": "AI Tools",
       "score": 67,
       "reasons": [
@@ -30,15 +46,30 @@
       ]
     },
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "title": "PainterEngine",
+      "url": "https://www.painterengine.com/",
+      "source": "Lobsters",
+      "published_at": "2026-12-13T13:46:15+00:00",
+      "excerpt": "https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md : english tutorial Comments",
+      "category": "AI Tools",
+      "score": 65,
+      "reasons": [
+        "Matches ai tools terms: ai, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
       "source": "TechCrunch",
-      "published_at": "2026-12-12T17:27:55+00:00",
-      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "category": "AI Tools",
       "score": 61,
       "reasons": [
-        "Matches ai tools terms: ai, openai",
+        "Matches ai tools terms: ai, claude",
         "Published in the last 30 hours",
         "Includes concrete operating or outcome data"
       ]
@@ -58,25 +89,57 @@
       ]
     },
     {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T23:31:19+00:00",
+      "excerpt": "",
+      "popularity": 541,
+      "category": "Discoveries",
+      "score": 57,
+      "reasons": [
+        "Matches discoveries terms: open source",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 541"
+      ]
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T12:40:17+00:00",
+      "excerpt": "",
+      "popularity": 425,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: deepseek",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 425"
+      ]
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
       "source": "Simon Willison",
-      "published_at": "2026-12-12T23:54:53+00:00",
-      "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documen",
+      "published_at": "2026-12-13T23:45:15+00:00",
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syn",
       "category": "AI Tools",
       "score": 54,
       "reasons": [
-        "Matches ai tools terms: ai, github",
+        "Matches ai tools terms: ai, agent",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
       "source": "Simon Willison",
-      "published_at": "2026-12-12T23:35:39+00:00",
-      "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that t",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO",
       "category": "AI Tools",
       "score": 54,
       "reasons": [
@@ -86,87 +149,81 @@
       ]
     },
     {
-      "title": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica https://space.langbot.app/cloud AI agents that work in your chats. Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look",
+      "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings security-audit A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox. This is the skill that seeded Cloudflare's vulnerability discovery harness, described in Build your own vulnerability h",
       "category": "AI Tools",
-      "score": 52,
+      "score": 43,
       "reasons": [
-        "Matches ai tools terms: ai, claude, deepseek",
+        "Matches ai tools terms: ai, agent, cloudflare",
         "Trusted specialist source"
       ]
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "source": "TechCrunch",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "category": "AI Tools",
-      "score": 46,
+      "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+      "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos",
+      "source": "Lobsters",
+      "published_at": "2026-12-13T23:25:25+00:00",
+      "excerpt": "Comments",
+      "category": "Indie Business",
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai, openai",
+        "Matches indie business terms: launch",
+        "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors",
-      "source": "Hacker News",
-      "published_at": "2026-12-13T01:03:29+00:00",
-      "excerpt": "",
-      "popularity": 103,
-      "category": "Indie Business",
-      "score": 41,
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-14T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is\u2026",
+      "category": "AI Tools",
+      "score": 38,
       "reasons": [
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data",
-        "Hacker News score: 103"
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T22:48:46+00:00",
-      "excerpt": "",
-      "popularity": 406,
-      "category": "Indie Business",
-      "score": 36,
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-14T10:00:00+00:00",
+      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors\u2026",
+      "category": "AI Tools",
+      "score": 38,
       "reasons": [
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 406"
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers",
-      "source": "Hacker News",
-      "published_at": "2026-12-12T21:44:48+00:00",
-      "excerpt": "",
-      "popularity": 585,
-      "category": "Indie Business",
-      "score": 36,
-      "reasons": [
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 585"
-      ]
-    },
-    {
-      "title": "Can Rivian\u2019s adventurous spirit survive the robotaxi era?",
-      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
       "source": "TechCrunch",
-      "published_at": "2026-12-12T18:06:17+00:00",
-      "excerpt": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here\u2019s how it could evolve.",
+      "published_at": "2026-12-13T21:51:05+00:00",
+      "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "category": "Indie Business",
+      "score": 35,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it\u2019s \u2018just the tip of the iceberg\u2019",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg",
+      "source": "TechCrunch",
+      "published_at": "2026-12-13T18:46:34+00:00",
+      "excerpt": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
       "category": "Technology",
       "score": 35,
       "reasons": [
-        "Matches technology terms: robot",
+        "Matches technology terms: chip",
         "Published in the last 30 hours"
       ]
     }
