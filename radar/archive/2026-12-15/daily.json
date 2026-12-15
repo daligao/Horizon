@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:31:53.295747+00:00",
+  "total_collected": 186,
+  "after_filtering": 64,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (13)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (28)"
+  },
+  "items": [
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 78,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 39K GitHub stars \u00b7 1.1M npm downloads (re",
+      "category": "AI Tools",
+      "score": 67,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T15:58:40+00:00",
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber \u2014 Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti",
+      "category": "AI Tools",
+      "score": 58,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T16:19:24+00:00",
+      "excerpt": "",
+      "popularity": 87,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 87"
+      ]
+    },
+    {
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T15:15:41+00:00",
+      "excerpt": "",
+      "popularity": 42,
+      "category": "AI Tools",
+      "score": 55,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 42"
+      ]
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "source": "Simon Willison",
+      "published_at": "2026-12-14T23:01:10+00:00",
+      "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. \u2014 Sarah Drasner , Recalculating How We U",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://hyperframes.studio The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart \u00b7 Showcase \u00b7 Catalog \u00b7 Docs \u00b7 Discord \u00b7 X \u00b7 YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a re",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Skills Catalog for Codex Important This repository is deprecated. For current Codex skill and plugin examples, use the OpenAI Plugins repository . If you want to add your own skills to Codex, follow the Build plugins guide, which includes instructions for creating a skill-only plugin. Agent Skills Agent Skills are folders of instructions, scripts, and resources that AI agents can discover and use to perform at specific tasks. Write once, use everywhere. Codex uses skills to help package capabili",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, openai",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T16:07:47+00:00",
+      "excerpt": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: revenue",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T14:28:43+00:00",
+      "excerpt": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-15T09:00:02+00:00",
+      "excerpt": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial dep",
+      "category": "AI Tools",
+      "score": 49,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Amazon\u2019s email campaign against NYC\u2019s Intro 518, the Delivery Protection Act",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T16:28:08+00:00",
+      "excerpt": "",
+      "popularity": 142,
+      "category": "AI Tools",
+      "score": 49,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 142"
+      ]
+    },
+    {
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "source": "The Pragmatic Engineer",
+      "published_at": "2026-12-15T17:37:25+00:00",
+      "excerpt": "The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-15T13:21:48+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Lobsters",
+      "published_at": "2026-12-15T02:56:49+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "source": "Lobsters",
+      "published_at": "2026-12-14T23:59:53+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-15T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today\u2019s robots are\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "excerpt": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot\u2019s own body. To understand why, look at\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
