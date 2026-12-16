@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T11:44:22.838624+00:00",
+  "total_collected": 186,
+  "after_filtering": 69,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (11)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (30)"
+  },
+  "items": [
+    {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 78,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. https://contextmode.ai Context Mode A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever. 40K GitHub stars \u00b7 1.2M npm downloads (re",
+      "category": "AI Tools",
+      "score": 67,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplac",
+      "category": "AI Tools",
+      "score": 67,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, openai",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T09:15:56+00:00",
+      "excerpt": "",
+      "popularity": 41,
+      "category": "AI Tools",
+      "score": 66,
+      "reasons": [
+        "Matches ai tools terms: ai, deepseek, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 41"
+      ]
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk",
+      "source": "Hacker News",
+      "published_at": "2026-12-15T16:19:24+00:00",
+      "excerpt": "",
+      "popularity": 229,
+      "category": "AI Tools",
+      "score": 64,
+      "reasons": [
+        "Matches ai tools terms: ai, openai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 229"
+      ]
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "source": "Hacker News",
+      "published_at": "2026-12-16T11:02:32+00:00",
+      "excerpt": "",
+      "popularity": 88,
+      "category": "AI Tools",
+      "score": 61,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 88"
+      ]
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T15:58:40+00:00",
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber \u2014 Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti",
+      "category": "AI Tools",
+      "score": 58,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. https://hyperframes.studio The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. Quickstart \u00b7 Showcase \u00b7 Catalog \u00b7 Docs \u00b7 Discord \u00b7 X \u00b7 YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a re",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "source": "TechCrunch",
+      "published_at": "2026-12-16T06:45:18+00:00",
+      "excerpt": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: revenue",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Apple expands the App Store\u2019s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T16:07:47+00:00",
+      "excerpt": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: revenue",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
+      "source": "TechCrunch",
+      "published_at": "2026-12-15T14:28:43+00:00",
+      "excerpt": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
+      "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-15T09:00:02+00:00",
+      "excerpt": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now underway elsewhere: on real production lines. TARSBOT contends that embodied intelligence will not mature merely by attaching a large language model (LLM) to a robot. Industrial dep",
+      "category": "AI Tools",
+      "score": 49,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "source": "Simon Willison",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-age",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "source": "The Pragmatic Engineer",
+      "published_at": "2026-12-15T17:37:25+00:00",
+      "excerpt": "The creator of Expo built a new \u201cAI-native\u201d language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-15T13:21:48+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Open Source, Inc: The World's Largest Company Doesn't Even Exist",
+      "url": "https://maevyn.codes/open-source-inc",
+      "source": "Lobsters",
+      "published_at": "2026-12-15T21:25:31+00:00",
+      "excerpt": "Comments",
+      "category": "Discoveries",
+      "score": 39,
+      "reasons": [
+        "Matches discoveries terms: open source",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+      "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-16T11:27:40+00:00",
+      "excerpt": "Comments",
+      "category": "Technology",
+      "score": 39,
+      "reasons": [
+        "Matches technology terms: space",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "excerpt": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-15T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today\u2019s robots are\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
