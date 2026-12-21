@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T05:00:01.338497+00:00",
-  "total_collected": 186,
-  "after_filtering": 42,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:40:32.994918+00:00",
+  "total_collected": 187,
+  "after_filtering": 44,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
-    "GitHub Trending": "ok (13)",
+    "GitHub Trending": "ok (14)",
     "The Pragmatic Engineer": "ok (20)",
     "Lobsters": "ok (25)",
     "MIT Technology Review": "ok (10)",
@@ -16,49 +16,52 @@
   },
   "items": [
     {
-      "title": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "source": "GitHub Trending",
-      "published_at": null,
-      "excerpt": "OpenAI Plugins Plugins This repository contains a curated collection of Codex plugin examples. Each plugin lives under plugins/ / with a required .codex-plugin/plugin.json manifest and optional companion surfaces such as skills/ , .app.json , .mcp.json , plugin-level agents/ , commands/ , hooks.json , assets/ , and other supporting files. The default marketplace lives at .agents/plugins/marketplace.json and points at the standard plugins/ directory. API key login users have a separate marketplac",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T01:58:31+00:00",
+      "excerpt": "",
+      "popularity": 148,
       "category": "AI Tools",
-      "score": 67,
+      "score": 75,
       "reasons": [
-        "Matches ai tools terms: ai, codex, openai",
+        "Matches ai tools terms: ai, agent",
         "Trusted specialist source",
-        "Includes concrete operating or outcome data"
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 148"
       ]
     },
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
       "source": "Hacker News",
-      "published_at": "2026-12-19T22:47:07+00:00",
+      "published_at": "2026-12-21T01:45:19+00:00",
       "excerpt": "",
-      "popularity": 579,
+      "popularity": 128,
       "category": "AI Tools",
-      "score": 57,
+      "score": 70,
       "reasons": [
-        "Matches ai tools terms: claude",
+        "Matches ai tools terms: ai, openai, agent",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 579"
+        "Hacker News score: 128"
       ]
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "source": "Hacker News",
-      "published_at": "2026-12-19T16:14:51+00:00",
+      "published_at": "2026-12-21T01:30:52+00:00",
       "excerpt": "",
-      "popularity": 1773,
+      "popularity": 300,
       "category": "AI Tools",
-      "score": 57,
+      "score": 68,
       "reasons": [
-        "Matches ai tools terms: claude",
+        "Matches ai tools terms: ai, claude",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 1773"
+        "Hacker News score: 300"
       ]
     },
     {
@@ -76,30 +79,70 @@
       ]
     },
     {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills & AAS Core Agentic Awesome Skills is a library of 3,873+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core f",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. https://www.hexstrike.com/ HexStrike AI MCP Agents v6.0 AI-Powered MCP Cybersecurity Automation Platform Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source": "TechCrunch",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
       "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
       "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit",
       "source": "Lobsters",
       "published_at": "2026-12-19T19:15:33+00:00",
       "excerpt": "Comments",
       "category": "Indie Business",
-      "score": 54,
+      "score": 44,
       "reasons": [
         "Matches indie business terms: profit",
         "Trusted specialist source",
-        "Published in the last 30 hours",
+        "Published this week",
         "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "An agentic skills framework & software development methodology that works. Superpowers Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them. Table of Contents How it works Commercial Services Getting Started Claude Code Antigravity Codex App Codex CLI Cursor Devin CLI Factory Droid Gemini CLI GitHub Copilot CLI Grok Build CLI Kimi Code OpenCode Pi Qwen Code H",
+      "excerpt": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. https://knolo.org Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anoth",
       "category": "AI Tools",
-      "score": 52,
+      "score": 43,
       "reasons": [
-        "Matches ai tools terms: codex, claude, agent",
+        "Matches ai tools terms: ai, agent, mcp",
         "Trusted specialist source"
       ]
     },
@@ -110,41 +153,52 @@
       "published_at": "2026-12-19T20:43:28+00:00",
       "excerpt": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
       "category": "AI Tools",
-      "score": 50,
+      "score": 40,
       "reasons": [
         "Matches ai tools terms: ai",
-        "Published in the last 30 hours",
+        "Published this week",
         "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "vllm-project/vllm-ascend",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "source": "GitHub Trending",
-      "published_at": null,
-      "excerpt": "Community maintained hardware plugin for vLLM on Huawei Ascend https://docs.vllm.ai/projects/ascend vLLM Ascend Plugin | About Ascend | Documentation | Support Matrix | #SIG-Ascend | Users Forum | Weekly Meeting | English | \u4e2d\u6587 Latest News \ud83d\udd25 [2026/12] We released the new post release v0.30.0.post2 ! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/10] We released the new official version v0.30.0 ! Please follow the official guide to start using vLLM Ascend Plugi",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc",
+      "source": "Lobsters",
+      "published_at": "2026-12-21T01:56:05+00:00",
+      "excerpt": "Comments",
       "category": "AI Tools",
-      "score": 47,
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai, llm",
+        "Matches ai tools terms: agent",
         "Trusted specialist source",
-        "Includes concrete operating or outcome data"
+        "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "source": "Hacker News",
-      "published_at": "2026-12-20T02:44:21+00:00",
-      "excerpt": "",
-      "popularity": 104,
-      "category": "AI Tools",
-      "score": 47,
+      "title": "How I made a custom game engine and released my first indie game",
+      "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+      "source": "Lobsters",
+      "published_at": "2026-12-20T23:53:22+00:00",
+      "excerpt": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process. I will start explaining the experience of releasing a game made with a custom engine, but I want to explore more topics such as music, art and game design too. Comments",
+      "category": "Indie Business",
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: deepseek",
+        "Matches indie business terms: indie",
         "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 104"
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "source": "TechCrunch",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -154,92 +208,24 @@
       "published_at": "2026-12-19T21:53:24+00:00",
       "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sou",
       "category": "AI Tools",
-      "score": 43,
+      "score": 33,
       "reasons": [
         "Matches ai tools terms: ai",
         "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "source": "TechCrunch",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "category": "Indie Business",
-      "score": 40,
-      "reasons": [
-        "Matches indie business terms: revenue",
-        "Published this week",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Brilliant Computer Chip Din\u00e9 Weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "source": "Lobsters",
-      "published_at": "2026-12-20T00:07:26+00:00",
-      "excerpt": "Comments",
-      "category": "Technology",
-      "score": 39,
-      "reasons": [
-        "Matches technology terms: chip",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "I think City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Lobsters",
-      "published_at": "2026-12-18T23:51:53+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
-      "url": "https://spectrum.ieee.org/california-deepfake-law",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-19T14:00:01+00:00",
-      "excerpt": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred \u20ac 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can\u2019t distinguish from the real thing. Legislatures around the ",
-      "category": "AI Tools",
-      "score": 38,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "source": "TechCrunch",
-      "published_at": "2026-12-19T20:05:57+00:00",
-      "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "category": "AI Tools",
-      "score": 35,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Powering Progress With Renewable Energy",
-      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-18T19:00:01+00:00",
-      "excerpt": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That\u2019s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electrical engineering professor and department chair Member grade Life Fellow Alma maters National Taiwan University in Taipei; University of Texas, Arlington \u201cYou can have all the fancy",
-      "category": "AI Tools",
-      "score": 28,
-      "reasons": [
-        "Matches ai tools terms: ai",
         "Published this week"
+      ]
+    },
+    {
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "source": "Simon Willison",
+      "published_at": "2026-12-20T22:50:17+00:00",
+      "excerpt": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Compo",
+      "category": "Indie Business",
+      "score": 22,
+      "reasons": [
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     }
   ]
