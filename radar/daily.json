@@ -1,79 +1,78 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T06:43:36.937664+00:00",
-  "total_collected": 187,
-  "after_filtering": 64,
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:59:56.686082+00:00",
+  "total_collected": 189,
+  "after_filtering": 69,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
-    "GitHub Trending": "ok (13)",
+    "GitHub Trending": "ok (17)",
     "The Pragmatic Engineer": "ok (20)",
     "Lobsters": "ok (25)",
     "MIT Technology Review": "ok (10)",
     "IEEE Spectrum": "ok (30)",
     "TechCrunch": "ok (20)",
-    "Hacker News": "ok (29)"
+    "Hacker News": "ok (27)"
   },
   "items": [
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
       "source": "Hacker News",
-      "published_at": "2026-12-21T19:52:37+00:00",
+      "published_at": "2026-12-22T15:58:09+00:00",
       "excerpt": "",
-      "popularity": 634,
-      "category": "AI Tools",
-      "score": 68,
-      "reasons": [
-        "Matches ai tools terms: llm, agent",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 634"
-      ]
-    },
-    {
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "source": "Hacker News",
-      "published_at": "2026-12-21T13:58:01+00:00",
-      "excerpt": "",
-      "popularity": 612,
-      "category": "AI Tools",
-      "score": 68,
-      "reasons": [
-        "Matches ai tools terms: ai, openai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 612"
-      ]
-    },
-    {
-      "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
-      "source": "TechCrunch",
-      "published_at": "2026-12-21T16:42:11+00:00",
-      "excerpt": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "popularity": 1419,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches ai tools terms: ai, openai, agent",
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 1419"
+      ]
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "source": "Simon Willison",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: llm, claude",
+        "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing",
       "source": "Hacker News",
-      "published_at": "2026-12-22T02:18:16+00:00",
+      "published_at": "2026-12-22T22:02:33+00:00",
       "excerpt": "",
-      "popularity": 408,
-      "category": "AI Tools",
-      "score": 57,
+      "popularity": 232,
+      "category": "Indie Business",
+      "score": 53,
       "reasons": [
-        "Matches ai tools terms: deepseek",
+        "Matches indie business terms: launch",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 408"
+        "Hacker News score: 232"
+      ]
+    },
+    {
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: agent, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -81,7 +80,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills & AAS Core Agentic Awesome Skills is a library of 3,882+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core f",
+      "excerpt": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. https://aaskills.tech/ Agentic Awesome Skills | AI Skills & AAS Core Agentic Awesome Skills is a library of 3,899+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration. Start here Install AAS Core f",
       "category": "AI Tools",
       "score": 52,
       "reasons": [
@@ -90,148 +89,133 @@
       ]
     },
     {
-      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
-      "source": "TechCrunch",
-      "published_at": "2026-12-21T20:14:47+00:00",
-      "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "category": "AI Tools",
-      "score": 50,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
-      "source": "TechCrunch",
-      "published_at": "2026-12-21T17:42:29+00:00",
-      "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "category": "AI Tools",
-      "score": 50,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours",
-        "Includes concrete operating or outcome data"
-      ]
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-21T19:26:41+00:00",
-      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that\u2026",
-      "category": "AI Tools",
-      "score": 49,
-      "reasons": [
-        "Matches ai tools terms: ai, claude",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
-      "source": "Simon Willison",
-      "published_at": "2026-12-21T23:59:32+00:00",
-      "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). \u2014 Artificial Analysis Tags: anthropic , claude , artificial-analys",
-      "category": "AI Tools",
-      "score": 43,
-      "reasons": [
-        "Matches ai tools terms: claude",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "source": "Simon Willison",
-      "published_at": "2026-12-21T23:47:39+00:00",
-      "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthro",
-      "category": "AI Tools",
-      "score": 43,
-      "reasons": [
-        "Matches ai tools terms: claude",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "HiveForensics-AI/knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. https://knolo.org Knolo Knolo is the open framework AI agents use to share knowledge with one another: pack it into a portable Knowledge Image, pin it by digest, mount it locally, and prove what was used. One agent packs knowledge into a file. Anoth",
+      "excerpt": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity. https://www.skills.sh/scenario-labs/skills Scenario Agent Skills Agent Skills that teach AI coding agents (Claude Code, Cursor, Codex, Copilot, and 70+ others) how to create production-ready content with Scenario through the Scenario M",
       "category": "AI Tools",
-      "score": 43,
+      "score": 52,
       "reasons": [
-        "Matches ai tools terms: ai, agent, mcp",
+        "Matches ai tools terms: ai, codex, claude",
         "Trusted specialist source"
       ]
     },
     {
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
-      "source": "GitHub Blog",
-      "published_at": "2026-12-21T17:30:16+00:00",
-      "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. https://ecc.tools Language: English | \u0627\u0644\u0639\u0631\u0628\u064a\u0629 | Portugu\u00eas (Brasil) | \u7b80\u4f53\u4e2d\u6587 | \u7e41\u9ad4\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | T\u00fcrk\u00e7e | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | Ti\u1ebfng Vi\u1ec7t | \u0e44\u0e17\u0e22 | Deutsch | Espa\u00f1ol | \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 | Polski | \u09ac\u09be\u0982\u09b2\u09be | Italiano | Fran\u00e7ais Warning Official sources only. Install ECC only from verified channels: the GitHub repository github.com/affaan-m/ECC , the n",
       "category": "AI Tools",
-      "score": 41,
+      "score": 52,
       "reasons": [
-        "Matches ai tools terms: github",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
       ]
     },
     {
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
-      "source": "GitHub Blog",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "source": "TechCrunch",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings \u2014 but it sure is unsettling when they try to persuade us otherwise.",
       "category": "AI Tools",
-      "score": 41,
+      "score": 46,
       "reasons": [
-        "Matches ai tools terms: github",
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "source": "TechCrunch",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "category": "AI Tools",
+      "score": 46,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "source": "TechCrunch",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "category": "AI Tools",
+      "score": 46,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "source": "Simon Willison",
+      "published_at": "2026-12-22T23:57:20+00:00",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: claude",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "I want to write good documentation, how do I become a better technical writer?",
-      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-      "source": "Lobsters",
-      "published_at": "2026-12-21T10:44:11+00:00",
-      "excerpt": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?",
-      "category": "Discoveries",
-      "score": 39,
+      "title": "Can decoding dog DNA explain how genes influence personality?",
+      "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T04:04:57+00:00",
+      "excerpt": "",
+      "popularity": 18,
+      "category": "AI Tools",
+      "score": 42,
       "reasons": [
-        "Matches discoveries terms: tutorial",
+        "Matches ai tools terms: ai",
         "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Published in the last 30 hours",
+        "Hacker News score: 18"
       ]
     },
     {
-      "title": "How well does your favorite database simplify a WHERE filter?",
-      "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
       "source": "Lobsters",
-      "published_at": "2026-12-21T14:10:09+00:00",
+      "published_at": "2026-12-22T10:59:44+00:00",
       "excerpt": "Comments",
-      "category": "Discoveries",
+      "category": "AI Tools",
       "score": 39,
       "reasons": [
-        "Matches discoveries terms: database",
+        "Matches ai tools terms: ai",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
       "source": "Lobsters",
-      "published_at": "2026-12-21T01:56:05+00:00",
+      "published_at": "2026-12-22T10:13:44+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Bloom: a (wip) design language for agentic development",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom",
+      "source": "Lobsters",
+      "published_at": "2026-12-23T05:29:27+00:00",
       "excerpt": "Comments",
       "category": "AI Tools",
       "score": 39,
@@ -242,24 +226,24 @@
       ]
     },
     {
-      "title": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
       "source": "MIT Technology Review",
-      "published_at": "2026-12-21T13:10:00+00:00",
-      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that\u2026",
+      "published_at": "2026-12-21T19:26:41+00:00",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that\u2026",
       "category": "AI Tools",
-      "score": 38,
+      "score": 39,
       "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
+        "Matches ai tools terms: ai, claude",
+        "Published this week"
       ]
     },
     {
-      "title": "The six worst technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026",
+      "title": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning",
       "source": "MIT Technology Review",
-      "published_at": "2026-12-21T10:00:00+00:00",
-      "excerpt": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than\u2026",
+      "published_at": "2026-12-22T13:10:00+00:00",
+      "excerpt": "This is today\u2019s edition of The Download, our weekday newsletter that provides a daily dose of what\u2019s going on in the world of technology. The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is\u2026",
       "category": "AI Tools",
       "score": 38,
       "reasons": [
@@ -268,11 +252,11 @@
       ]
     },
     {
-      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
-      "url": "https://spectrum.ieee.org/career",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-21T19:00:02+00:00",
-      "excerpt": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them. To address the challenge, IEEE held its first virtual Global Career Fair on 23 and 24 September. The IEEE Industry Engagement Committee (IEC) organized it w",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated\u2026",
       "category": "AI Tools",
       "score": 38,
       "reasons": [
@@ -281,16 +265,30 @@
       ]
     },
     {
-      "title": "China\u2019s Memory-Chip Makers Will Take on the World in 2027",
-      "url": "https://spectrum.ieee.org/chinese-memory-industry",
+      "title": "AI\u2019s Next New Thing Could Be an Old Idea",
+      "url": "https://spectrum.ieee.org/recurrent-neural-network",
       "source": "IEEE Spectrum",
-      "published_at": "2026-12-21T15:00:02+00:00",
-      "excerpt": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It\u2019s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry\u2019s decades-long journey. Prior to 2016, Chinese companies weren\u2019t at all relevant in the global memory market. By the second quarter of 2026, however, CXMT had grown to take 10 percent of globa",
-      "category": "Technology",
+      "published_at": "2026-12-22T14:00:01+00:00",
+      "excerpt": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it\u2019s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for \u201cdispensing with recurrence\u2026entirely.\u201d But recently, something surprising has happened. Recurrence has made a recurrence. In a recurrent neural networ",
+      "category": "AI Tools",
       "score": 38,
       "reasons": [
-        "Matches technology terms: chip",
+        "Matches ai tools terms: ai",
         "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "source": "Simon Willison",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). \u2014 Artificial Analysis Tags: anthropic , claude , artificial-analys",
+      "category": "AI Tools",
+      "score": 33,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published this week"
       ]
     }
   ]
