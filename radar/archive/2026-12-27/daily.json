@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:45:07.471540+00:00",
+  "total_collected": 187,
+  "after_filtering": 40,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (14)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (28)"
+  },
+  "items": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T16:19:19+00:00",
+      "excerpt": "",
+      "popularity": 915,
+      "category": "AI Tools",
+      "score": 72,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 915"
+      ]
+    },
+    {
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. https://reverseapi.dev Reverse API Engineer Turn websites into APIs. Browse (or let an agent browse), and get a clean, typed client for the endpoints the site actually uses. Agent mode How it works You give it a website and a goal (\"fetch all Apple jobs\"). A browser visits the site, either driven by you or by an AI agent. Network traffic is captured to a HAR file. Your configured model reads",
+      "category": "AI Tools",
+      "score": 67,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T17:35:31+00:00",
+      "excerpt": "",
+      "popularity": 169,
+      "category": "AI Tools",
+      "score": 65,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 169"
+      ]
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T00:31:37+00:00",
+      "excerpt": "",
+      "popularity": 291,
+      "category": "Discoveries",
+      "score": 56,
+      "reasons": [
+        "Matches discoveries terms: design",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 291"
+      ]
+    },
+    {
+      "title": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "dsh-go \u2014 DeepSeek Harness Claude Code Codex Antigravity\u7b49Agent\u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002 https://go.chimneys.ai English \u00b7 \u7b80\u4f53\u4e2d\u6587 \u00b7 \u65e5\u672c\u8a9e \u00b7 \u0420\u0443\u0441\u0441\u043a\u0438\u0439 \u00b7 \ud55c\uad6d\uc5b4 \u00b7 Espa\u00f1ol A community client for DeepSeek Harness and other coding agents, on Android \u00b7 iOS \u00b7 HarmonyOS \u00b7 Windows \u00b7 macOS \u00b7 Linux ( user guide \u00b7 architecture ). Android arm64 APK (in-app updates) \u00b7 iOS unsigned IPA \u00b7 HarmonyOS unsigned HAP \u00b7 Windows x64 installer & zip \u00b7 macOS dmg (Apple silicon & Intel) \u00b7 Linux x64 AppImage & tar.gz. DSH and your other a",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. https://open-codereview.ai OpenCodeReview English | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | T\u00fcrk\u00e7e | Fran\u00e7ais | Ti\u1ebfng Vi\u1ec7t | Bahasa Indonesia | Portugu\u00eas (Brasil) What is Open Code Review? Open Code Review is an AI-powered code review CLI tool",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, openai",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source": "TechCrunch",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "category": "AI Tools",
+      "score": 50,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "source": "Simon Willison",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. \u2014 Sholto Douglas, Anthropic , in respon",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "10-411: Compilers for Machine Learning",
+      "url": "https://10-411.com/",
+      "source": "Lobsters",
+      "published_at": "2026-12-26T11:55:25+00:00",
+      "excerpt": "Instructor: George Hotz Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: machine learning",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "excerpt": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "category": "Technology",
+      "score": 35,
+      "reasons": [
+        "Matches technology terms: space",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "source": "Lobsters",
+      "published_at": "2026-12-26T04:50:51+00:00",
+      "excerpt": "Comments",
+      "category": "Indie Business",
+      "score": 33,
+      "reasons": [
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "source": "Lobsters",
+      "published_at": "2026-12-25T18:02:55+00:00",
+      "excerpt": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Difficulty: I hand-crafted the puzzles to be below the difficulty level of Advent of Code. AI: I made the game without the use of AI and the general idea is that people would enjoy the puzzles without outsourcing them to AI as well. Available at https://devmysteryhunt.lamdera.app , op",
+      "category": "AI Tools",
+      "score": 29,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published this week"
+      ]
+    }
+  ]
+}
