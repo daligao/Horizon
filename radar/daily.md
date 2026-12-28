@@ -1,65 +1,71 @@
-# Horizon Daily Radar — 2026-12-27
+# Horizon Daily Radar — 2026-12-28
 
-Collected: 187 · After filtering: 40 · Selected: 13
+Collected: 185 · After filtering: 42 · Selected: 15
 
 Rules-only ranking; no AI summary or external AI service was used.
 
 ## Indie Business
 
-### [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X) — 33/100
-Source: Lobsters · Published: 2026-12-26T04:50:51+00:00
-Reason: Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data
+### [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers) — 50/100
+Source: TechCrunch · Published: 2026-12-27T17:18:49+00:00
+Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
 
 ## AI Tools
 
-### [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — 72/100
-Source: Hacker News · Published: 2026-12-26T16:19:19+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 915
+### [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — 72/100
+Source: Hacker News · Published: 2026-12-27T13:29:24+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 390
 
-### [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 67/100
-Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source; Includes concrete operating or outcome data
+### [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — 57/100
+Source: Hacker News · Published: 2026-12-28T02:32:15+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 834
 
-### [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) — 65/100
-Source: Hacker News · Published: 2026-12-26T17:35:31+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 169
-
-### [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 52/100
+### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 52/100
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 52/100
+### [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — 52/100
 Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, llm, openai; Trusted specialist source
+Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 
-### [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back) — 50/100
-Source: TechCrunch · Published: 2026-12-26T18:25:12+00:00
-Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
+### [lusor-ai/lusor](https://github.com/lusor-ai/lusor) — 52/100
+Source: GitHub Trending · Published: Unknown
+Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
-### [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas) — 43/100
-Source: Simon Willison · Published: 2026-12-26T05:10:47+00:00
+### [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static) — 43/100
+Source: Simon Willison · Published: 2026-12-27T12:25:25+00:00
+Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours
+
+### [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings) — 43/100
+Source: Simon Willison · Published: 2026-12-27T11:54:04+00:00
+Reason: Matches ai tools terms: agent; Trusted specialist source; Published in the last 30 hours
+
+### [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289) — 43/100
+Source: Simon Willison · Published: 2026-12-27T10:05:56+00:00
+Reason: Matches ai tools terms: agent; Trusted specialist source; Published in the last 30 hours
+
+### [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work) — 39/100
+Source: Lobsters · Published: 2026-12-27T08:19:01+00:00
+Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours
+
+### [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app) — 39/100
+Source: Lobsters · Published: 2026-12-27T14:37:41+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [10-411: Compilers for Machine Learning](https://10-411.com/) — 39/100
-Source: Lobsters · Published: 2026-12-26T11:55:25+00:00
-Reason: Matches ai tools terms: machine learning; Trusted specialist source; Published in the last 30 hours
-
-### [North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering) — 35/100
-Source: TechCrunch · Published: 2026-12-26T21:30:32+00:00
+### [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable) — 35/100
+Source: TechCrunch · Published: 2026-12-27T22:15:00+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
-### [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE) — 29/100
-Source: Lobsters · Published: 2026-12-25T18:02:55+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published this week
+### [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography) — 35/100
+Source: TechCrunch · Published: 2026-12-27T19:32:22+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Technology
 
-### [The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield) — 35/100
-Source: TechCrunch · Published: 2026-12-26T16:00:00+00:00
-Reason: Matches technology terms: space; Published in the last 30 hours
+### [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed) — 57/100
+Source: Hacker News · Published: 2026-12-28T00:56:44+00:00
+Reason: Matches technology terms: battery; Trusted specialist source; Published in the last 30 hours; Hacker News score: 359
 
-## Discoveries
-
-### [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) — 56/100
-Source: Hacker News · Published: 2026-12-26T00:31:37+00:00
-Reason: Matches discoveries terms: design; Trusted specialist source; Published in the last 30 hours; Hacker News score: 291
+### [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json) — 39/100
+Source: Lobsters · Published: 2026-12-27T16:49:14+00:00
+Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
