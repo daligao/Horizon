@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:32:37.556174+00:00",
+  "total_collected": 185,
+  "after_filtering": 42,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (11)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (29)"
+  },
+  "items": [
+    {
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "excerpt": "",
+      "popularity": 390,
+      "category": "AI Tools",
+      "score": 72,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data",
+        "Hacker News score: 390"
+      ]
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T02:32:15+00:00",
+      "excerpt": "",
+      "popularity": 834,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 834"
+      ]
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T00:56:44+00:00",
+      "excerpt": "",
+      "popularity": 359,
+      "category": "Technology",
+      "score": 57,
+      "reasons": [
+        "Matches technology terms: battery",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 359"
+      ]
+    },
+    {
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees. https://agent-reach.ai \ud83d\udc41\ufe0f Agent Reach \u8ba9\u4f60\u7684 AI \u8bfb\u61c2\u5c0f\u7ea2\u4e66\u3001B\u7ad9\u3001YouTube\u3001Reddit \u2014\u2014 \u4e0d\u53ea\u662f\u641c\u4e2a\u6807\u9898 \u514d\u8d39\u5f00\u6e90\uff0c\u672c\u5730\u4e00\u952e\u88c5\u8fdb Claude Code\u3001Codex\u3001Cursor\u3001OpenClaw\u3001WorkBuddy \u7b49\u5e38\u7528 Agent \u7528 ChatGPT\u3001Claude App \u7b49\u7f51\u9875/\u624b\u673a\u7aef\uff1f\u4e5f\u53ef\u4ee5\u76f4\u63a5\u7528 \u4e91\u7aef\u7248 \uff08\u514d\u5b89\u88c5\uff09 \u514d\u8d39\u672c\u5730\u5b89\u88c5 \u00b7 \u4e91\u7aef\u7248 \u7b80\u4f53\u4e2d\u6587 English \u65e5\u672c\u8a9e \ud55c\uad6d\uc5b4 Espa\u00f1ol Portugu\u00eas (Brasil) \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \ud83d\udcac \u6709\u95ee\u9898\u3001\u60f3\u8981\u65b0\u5e73\u53f0\u3001\u6216\u8005\u60f3\u770b\u770b\u522b\u4eba\u600e\u4e48\u7528\uff1f\u6765 Discord \u793e\u533a \u804a\u804a\u3002 \u2764\ufe0f\u8d5e\u52a9\u5546 \u60f3\u51fa\u73b0\u5728\u8fd9\u91cc\uff1f \u70b9\u51fb\u5c55\u5f00 Bright Data \u4eae\u6570\u636e | \u5168\u7403\u9886\u5148\u7684\u6570\u636e\u91c7\u96c6\u57fa\u7840\u8bbe\u65bd\u3002",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. https://opendatalab.github.io/MinerU/ name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. Make complex documents AI-ready English \u00b7 \u7b80\u4f53\u4e2d\u6587 | Docs \u00b7 Quick ",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, llm, agent",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. https://lusor.ai Deutsch | English | Espa\u00f1ol | Fran\u00e7ais | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Portugu\u00eas | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | \u4e2d\u6587 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consum",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "source": "TechCrunch",
+      "published_at": "2026-12-27T17:18:49+00:00",
+      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised \u201climited information about some customers.\"",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: customers",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "source": "Simon Willison",
+      "published_at": "2026-12-27T12:25:25+00:00",
+      "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "source": "Simon Willison",
+      "published_at": "2026-12-27T11:54:04+00:00",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "source": "Simon Willison",
+      "published_at": "2026-12-27T10:05:56+00:00",
+      "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival \u2014 Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and d",
+      "category": "AI Tools",
+      "score": 43,
+      "reasons": [
+        "Matches ai tools terms: agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "url": "https://chunkofcoal.com/posts/gpu-json",
+      "source": "Lobsters",
+      "published_at": "2026-12-27T16:49:14+00:00",
+      "excerpt": "Comments",
+      "category": "Technology",
+      "score": 39,
+      "reasons": [
+        "Matches technology terms: gpu",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Rust\u2019s LLM policy doesn\u2019t work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "source": "Lobsters",
+      "published_at": "2026-12-27T08:19:01+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app",
+      "source": "Lobsters",
+      "published_at": "2026-12-27T14:37:41+00:00",
+      "excerpt": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemini access. So did some research, readings and decided to build a compaction tool for e-books that can be plugged in via USB drive to a mobile and read offline. (It needed to be fast, compact compressi",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source": "TechCrunch",
+      "published_at": "2026-12-27T22:15:00+00:00",
+      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
