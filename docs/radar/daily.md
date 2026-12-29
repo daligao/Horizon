@@ -1,24 +1,36 @@
-# Horizon Daily Radar — 2026-12-28
+# Horizon Daily Radar — 2026-12-29
 
-Collected: 185 · After filtering: 42 · Selected: 15
+Collected: 188 · After filtering: 48 · Selected: 14
 
 Rules-only ranking; no AI summary or external AI service was used.
 
 ## Indie Business
 
-### [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers) — 50/100
-Source: TechCrunch · Published: 2026-12-27T17:18:49+00:00
-Reason: Matches indie business terms: customers; Published in the last 30 hours; Includes concrete operating or outcome data
+### [What’s next in space for 2027](https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027) — 38/100
+Source: MIT Technology Review · Published: 2026-12-28T10:00:00+00:00
+Reason: Matches indie business terms: launch; Published in the last 30 hours
 
 ## AI Tools
 
-### [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — 72/100
-Source: Hacker News · Published: 2026-12-27T13:29:24+00:00
-Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Includes concrete operating or outcome data; Hacker News score: 390
+### [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) — 57/100
+Source: Hacker News · Published: 2026-12-29T01:18:53+00:00
+Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 394
 
-### [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — 57/100
-Source: Hacker News · Published: 2026-12-28T02:32:15+00:00
-Reason: Matches ai tools terms: claude; Trusted specialist source; Published in the last 30 hours; Hacker News score: 834
+### [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) — 57/100
+Source: Hacker News · Published: 2026-12-28T19:51:59+00:00
+Reason: Matches ai tools terms: deepseek; Trusted specialist source; Published in the last 30 hours; Hacker News score: 481
+
+### [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027) — 57/100
+Source: Hacker News · Published: 2026-12-28T19:39:32+00:00
+Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours; Hacker News score: 404
+
+### [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack) — 52/100
+Source: GitHub Blog · Published: 2026-12-28T16:00:00+00:00
+Reason: Matches ai tools terms: ai, github; Trusted specialist source; Published in the last 30 hours
+
+### [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 52/100
+Source: GitHub Trending · Published: Unknown
+Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 
 ### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 52/100
 Source: GitHub Trending · Published: Unknown
@@ -28,44 +40,28 @@ Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
 Source: GitHub Trending · Published: Unknown
 Reason: Matches ai tools terms: ai, llm, agent; Trusted specialist source
 
-### [lusor-ai/lusor](https://github.com/lusor-ai/lusor) — 52/100
-Source: GitHub Trending · Published: Unknown
-Reason: Matches ai tools terms: ai, codex, claude; Trusted specialist source
+### [How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z) — 50/100
+Source: TechCrunch · Published: 2026-12-28T19:08:14+00:00
+Reason: Matches ai tools terms: ai; Published in the last 30 hours; Includes concrete operating or outcome data
 
-### [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static) — 43/100
-Source: Simon Willison · Published: 2026-12-27T12:25:25+00:00
-Reason: Matches ai tools terms: github; Trusted specialist source; Published in the last 30 hours
+### [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027) — 46/100
+Source: TechCrunch · Published: 2026-12-28T20:33:01+00:00
+Reason: Matches ai tools terms: ai, openai; Published in the last 30 hours
 
-### [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings) — 43/100
-Source: Simon Willison · Published: 2026-12-27T11:54:04+00:00
-Reason: Matches ai tools terms: agent; Trusted specialist source; Published in the last 30 hours
-
-### [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289) — 43/100
-Source: Simon Willison · Published: 2026-12-27T10:05:56+00:00
-Reason: Matches ai tools terms: agent; Trusted specialist source; Published in the last 30 hours
-
-### [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work) — 39/100
-Source: Lobsters · Published: 2026-12-27T08:19:01+00:00
-Reason: Matches ai tools terms: llm; Trusted specialist source; Published in the last 30 hours
-
-### [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app) — 39/100
-Source: Lobsters · Published: 2026-12-27T14:37:41+00:00
+### [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan) — 39/100
+Source: Lobsters · Published: 2026-12-29T01:08:58+00:00
 Reason: Matches ai tools terms: ai; Trusted specialist source; Published in the last 30 hours
 
-### [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable) — 35/100
-Source: TechCrunch · Published: 2026-12-27T22:15:00+00:00
+### [This invisible light could make indoor air safer](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer) — 38/100
+Source: MIT Technology Review · Published: 2026-12-28T10:00:00+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
-### [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography) — 35/100
-Source: TechCrunch · Published: 2026-12-27T19:32:22+00:00
+### [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch) — 35/100
+Source: TechCrunch · Published: 2026-12-28T22:30:28+00:00
 Reason: Matches ai tools terms: ai; Published in the last 30 hours
 
 ## Technology
 
-### [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed) — 57/100
-Source: Hacker News · Published: 2026-12-28T00:56:44+00:00
-Reason: Matches technology terms: battery; Trusted specialist source; Published in the last 30 hours; Hacker News score: 359
-
-### [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json) — 39/100
-Source: Lobsters · Published: 2026-12-27T16:49:14+00:00
-Reason: Matches technology terms: gpu; Trusted specialist source; Published in the last 30 hours
+### [Brain-Like Computing Is Coming to Consumers in 2027](https://spectrum.ieee.org/neuromorphic-gadgets) — 49/100
+Source: IEEE Spectrum · Published: 2026-12-28T15:00:03+00:00
+Reason: Matches technology terms: chip, energy; Published in the last 30 hours
