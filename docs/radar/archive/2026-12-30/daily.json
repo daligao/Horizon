@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:26:01.080713+00:00",
+  "total_collected": 185,
+  "after_filtering": 56,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (11)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (29)"
+  },
+  "items": [
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 63,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:30:35+00:00",
+      "excerpt": "",
+      "popularity": 91,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 91"
+      ]
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you\u2019re entitled to your own deeply held convictions no matter your age. For me, it feels like I\u2019ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . \u2014 Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source": "Simon Willison",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript sess",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | \u7e41\u9ad4\u4e2d\u6587 | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? \u00b7 Quickstart \u00b7 What it makes \u00b7 Prompts \u00b7 Games \u00b7 All pages \u00b7 Changelog \u25b6 Film",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef https://thisnick.github.io/agent-wechat/ Agent WeChat English | \u7b80\u4f53\u4e2d\u6587 Open source WeChat client alternative for desktop, AI agents, and automation. \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef\uff1a\u652f\u6301\u684c\u9762\u7aef\u3001\u547d\u4ee4\u884c\uff08CLI\uff09\u3001HTTP API \u4e0e OpenClaw AI \u667a\u80fd\u4f53\uff0c\u65e0\u9700\u8fd0\u884c\u5b98\u65b9\u5fae\u4fe1\u3002 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent \u2014 without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. https://lusor.ai Watch the product video Deutsch | English | Espa\u00f1ol | Fran\u00e7ais | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Portugu\u00eas | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | \u4e2d\u6587 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store inst",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "category": "Indie Business",
+      "score": 50,
+      "reasons": [
+        "Matches indie business terms: profit",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T05:12:17+00:00",
+      "excerpt": "",
+      "popularity": 107,
+      "category": "AI Tools",
+      "score": 47,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 107"
+      ]
+    },
+    {
+      "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T19:44:30+00:00",
+      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "category": "Technology",
+      "score": 46,
+      "reasons": [
+        "Matches technology terms: chip, space",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T16:05:00+00:00",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "category": "Technology",
+      "score": 46,
+      "reasons": [
+        "Matches technology terms: semiconductor, robot",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T04:39:27+00:00",
+      "excerpt": "",
+      "popularity": 88,
+      "category": "AI Tools",
+      "score": 46,
+      "reasons": [
+        "Matches ai tools terms: claude",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 88"
+      ]
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan",
+      "source": "Lobsters",
+      "published_at": "2026-12-29T01:08:58+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "source": "Lobsters",
+      "published_at": "2026-12-29T17:08:16+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally",
+      "source": "Lobsters",
+      "published_at": "2026-12-30T01:32:46+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "How will we know when we\u2019ve found life beyond Earth?",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars\u2019s Chryse Planitia, extended its sampler arm, and scooped up a\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-29T10:00:00+00:00",
+      "excerpt": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,\u2026",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-29T19:00:03+00:00",
+      "excerpt": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she\u2019d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research p",
+      "category": "Indie Business",
+      "score": 38,
+      "reasons": [
+        "Matches indie business terms: launch",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Who Gets the Moon\u2019s Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-29T15:00:03+00:00",
+      "excerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications\u2014 on Earth , and now on the moon, too. They\u2019ll gather at the International Telecommunication Union \u2019s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and ",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    }
+  ]
+}
