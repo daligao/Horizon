@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:21:01.377109+00:00",
+  "total_collected": 185,
+  "after_filtering": 47,
+  "source_status": {
+    "Simon Willison": "ok (30)",
+    "GitHub Blog": "ok (10)",
+    "GitHub Trending": "ok (11)",
+    "The Pragmatic Engineer": "ok (20)",
+    "Lobsters": "ok (25)",
+    "MIT Technology Review": "ok (10)",
+    "IEEE Spectrum": "ok (30)",
+    "TechCrunch": "ok (20)",
+    "Hacker News": "ok (29)"
+  },
+  "items": [
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "excerpt": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "category": "AI Tools",
+      "score": 63,
+      "reasons": [
+        "Matches ai tools terms: agent, github, automation",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T16:50:14+00:00",
+      "excerpt": "",
+      "popularity": 1054,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 1054"
+      ]
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "excerpt": "",
+      "popularity": 907,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 907"
+      ]
+    },
+    {
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "excerpt": "",
+      "popularity": 480,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 480"
+      ]
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \u2014 Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T01:19:23+00:00",
+      "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you\u2019re entitled to your own deeply held convictions no matter your age. For me, it feels like I\u2019ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . \u2014 Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell\u2019s speech motor cortex, positioned to record commands his body could no\u2026",
+      "category": "AI Tools",
+      "score": 53,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | \u7e41\u9ad4\u4e2d\u6587 | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Fran\u00e7ais | Ti\u1ebfng Vi\u1ec7t Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move \u00b7 Which AI? \u00b7 Quickstart \u00b7 What it makes \u00b7 Prompts ",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) \u00b7 \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef https://thisnick.github.io/agent-wechat/ Agent WeChat English | \u7b80\u4f53\u4e2d\u6587 Open source WeChat client alternative for desktop, AI agents, and automation. \u5f00\u6e90\u5fae\u4fe1\u5ba2\u6237\u7aef\uff1a\u652f\u6301\u684c\u9762\u7aef\u3001\u547d\u4ee4\u884c\uff08CLI\uff09\u3001HTTP API \u4e0e OpenClaw AI \u667a\u80fd\u4f53\uff0c\u65e0\u9700\u8fd0\u884c\u5b98\u65b9\u5fae\u4fe1\u3002 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent \u2014 without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, agent, github",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "source": "GitHub Trending",
+      "published_at": null,
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees. https://agent-reach.ai \ud83d\udc41\ufe0f Agent Reach \u8ba9\u4f60\u7684 AI \u8bfb\u61c2\u5c0f\u7ea2\u4e66\u3001B\u7ad9\u3001YouTube\u3001Reddit \u2014\u2014 \u4e0d\u53ea\u662f\u641c\u4e2a\u6807\u9898 \u514d\u8d39\u5f00\u6e90\uff0c\u672c\u5730\u4e00\u952e\u88c5\u8fdb Claude Code\u3001Codex\u3001Cursor\u3001OpenClaw\u3001WorkBuddy \u7b49\u5e38\u7528 Agent \u7528 ChatGPT\u3001Claude App \u7b49\u7f51\u9875/\u624b\u673a\u7aef\uff1f\u4e5f\u53ef\u4ee5\u76f4\u63a5\u7528 \u4e91\u7aef\u7248 \uff08\u514d\u5b89\u88c5\uff09 \u514d\u8d39\u672c\u5730\u5b89\u88c5 \u00b7 \u4e91\u7aef\u7248 \u7b80\u4f53\u4e2d\u6587 English \u65e5\u672c\u8a9e \ud55c\uad6d\uc5b4 Espa\u00f1ol Portugu\u00eas (Brasil) \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \ud83d\udcac \u6709\u95ee\u9898\u3001\u60f3\u8981\u65b0\u5e73\u53f0\u3001\u6216\u8005\u60f3\u770b\u770b\u522b\u4eba\u600e\u4e48\u7528\uff1f\u6765 Discord \u793e\u533a \u804a\u804a\u3002 \u2764\ufe0f\u8d5e\u52a9\u5546 \u60f3\u51fa\u73b0\u5728\u8fd9\u91cc\uff1f \u70b9\u51fb\u5c55\u5f00 Bright Data \u4eae\u6570\u636e | \u5168\u7403\u9886\u5148\u7684\u6570\u636e\u91c7\u96c6\u57fa\u7840\u8bbe\u65bd\u3002",
+      "category": "AI Tools",
+      "score": 52,
+      "reasons": [
+        "Matches ai tools terms: ai, codex, claude",
+        "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source": "Simon Willison",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript sess",
+      "category": "AI Tools",
+      "score": 44,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published this week"
+      ]
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "category": "Indie Business",
+      "score": 40,
+      "reasons": [
+        "Matches indie business terms: profit",
+        "Published this week",
+        "Includes concrete operating or outcome data"
+      ]
+    },
+    {
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "The Pragmatic Engineer",
+      "published_at": "2026-12-30T16:11:37+00:00",
+      "excerpt": "Shawn \u201cswyx\u201d Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally",
+      "source": "Lobsters",
+      "published_at": "2026-12-30T01:32:46+00:00",
+      "excerpt": "Comments",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: github",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+      "url": "https://kol-ot.org/en",
+      "source": "Lobsters",
+      "published_at": "2026-12-30T12:10:24+00:00",
+      "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad. The main constraint is that Hebrew stacks clitic prefixes (\u05d5/\u05e9/\u05d4/\u05d1/\u05db/\u05dc/\u05de and combinations), so a flat dictionary runs into OpenType lookup limits quickly. Instead, the font runs a 3-pass GSUB prefix peeler over ~83k exact words and ~52k stems (~900k forms), plus ~2 ,900 ChainContextSubs",
+      "category": "AI Tools",
+      "score": 39,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-30T15:00:03+00:00",
+      "excerpt": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental ",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-30T13:51:35+00:00",
+      "excerpt": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let\u2019s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going\u2014like power-grid-aware data centers and faster and cheaper AI models\u2014or countering flagrant AI abuse, such as California\u2019s rules to thwart deepfakes. Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferat",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T19:44:30+00:00",
+      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "category": "Technology",
+      "score": 36,
+      "reasons": [
+        "Matches technology terms: chip, space",
+        "Published this week"
+      ]
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "source": "TechCrunch",
+      "published_at": "2026-12-30T18:49:46+00:00",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-29T23:09:36+00:00",
+      "excerpt": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typical case, followed throughout this article, is an edge-related failure pattern that appears across s",
+      "category": "AI Tools",
+      "score": 28,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published this week"
+      ]
+    }
+  ]
+}

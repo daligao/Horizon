@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T06:26:01.080713+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:21:01.377109+00:00",
   "total_collected": 185,
-  "after_filtering": 56,
+  "after_filtering": 47,
   "source_status": {
     "Simon Willison": "ok (30)",
     "GitHub Blog": "ok (10)",
@@ -16,33 +16,79 @@
   },
   "items": [
     {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
       "source": "GitHub Blog",
-      "published_at": "2026-12-29T16:00:00+00:00",
-      "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "excerpt": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "category": "AI Tools",
       "score": 63,
       "reasons": [
-        "Matches ai tools terms: ai, agent, github",
+        "Matches ai tools terms: agent, github, automation",
         "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha",
       "source": "Hacker News",
-      "published_at": "2026-12-29T11:30:35+00:00",
+      "published_at": "2026-12-30T16:50:14+00:00",
       "excerpt": "",
-      "popularity": 91,
+      "popularity": 1054,
       "category": "AI Tools",
       "score": 57,
       "reasons": [
-        "Matches ai tools terms: ai, agent",
+        "Matches ai tools terms: ai",
         "Trusted specialist source",
         "Published in the last 30 hours",
-        "Hacker News score: 91"
+        "Hacker News score: 1054"
+      ]
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T16:38:29+00:00",
+      "excerpt": "",
+      "popularity": 907,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 907"
+      ]
+    },
+    {
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "excerpt": "",
+      "popularity": 480,
+      "category": "AI Tools",
+      "score": 57,
+      "reasons": [
+        "Matches ai tools terms: agent",
+        "Trusted specialist source",
+        "Published in the last 30 hours",
+        "Hacker News score: 480"
+      ]
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "source": "Simon Willison",
+      "published_at": "2026-12-30T12:44:22+00:00",
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. \u2014 Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "category": "AI Tools",
+      "score": 54,
+      "reasons": [
+        "Matches ai tools terms: ai, llm",
+        "Trusted specialist source",
+        "Published in the last 30 hours"
       ]
     },
     {
@@ -60,17 +106,17 @@
       ]
     },
     {
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
-      "source": "Simon Willison",
-      "published_at": "2026-12-29T20:24:35+00:00",
-      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript sess",
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
+      "source": "MIT Technology Review",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell\u2019s speech motor cortex, positioned to record commands his body could no\u2026",
       "category": "AI Tools",
-      "score": 54,
+      "score": 53,
       "reasons": [
-        "Matches ai tools terms: ai, agent",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours",
+        "Includes concrete operating or outcome data"
       ]
     },
     {
@@ -78,7 +124,7 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | \u7e41\u9ad4\u4e2d\u6587 | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. Which AI? \u00b7 Quickstart \u00b7 What it makes \u00b7 Prompts \u00b7 Games \u00b7 All pages \u00b7 Changelog \u25b6 Film",
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. Agent Sprite Forge Languages: English | \u7e41\u9ad4\u4e2d\u6587 | \u7b80\u4f53\u4e2d\u6587 | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Fran\u00e7ais | Ti\u1ebfng Vi\u1ec7t Agent skills that turn a request into 2D game art: characters, moves, maps, and whole games you can play in the browser. For Claude Code, Codex, Grok and Antigravity. One AI subscription is enough , and you need no API key. See it move \u00b7 Which AI? \u00b7 Quickstart \u00b7 What it makes \u00b7 Prompts ",
       "category": "AI Tools",
       "score": 52,
       "reasons": [
@@ -100,16 +146,30 @@
       ]
     },
     {
-      "title": "lusor-ai/lusor",
-      "url": "https://github.com/lusor-ai/lusor",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
       "source": "GitHub Trending",
       "published_at": null,
-      "excerpt": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. https://lusor.ai Watch the product video Deutsch | English | Espa\u00f1ol | Fran\u00e7ais | \u65e5\u672c\u8a9e | \ud55c\uad6d\uc5b4 | Portugu\u00eas | \u0420\u0443\u0441\u0441\u043a\u0438\u0439 | \u4e2d\u6587 Drive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store inst",
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees. https://agent-reach.ai \ud83d\udc41\ufe0f Agent Reach \u8ba9\u4f60\u7684 AI \u8bfb\u61c2\u5c0f\u7ea2\u4e66\u3001B\u7ad9\u3001YouTube\u3001Reddit \u2014\u2014 \u4e0d\u53ea\u662f\u641c\u4e2a\u6807\u9898 \u514d\u8d39\u5f00\u6e90\uff0c\u672c\u5730\u4e00\u952e\u88c5\u8fdb Claude Code\u3001Codex\u3001Cursor\u3001OpenClaw\u3001WorkBuddy \u7b49\u5e38\u7528 Agent \u7528 ChatGPT\u3001Claude App \u7b49\u7f51\u9875/\u624b\u673a\u7aef\uff1f\u4e5f\u53ef\u4ee5\u76f4\u63a5\u7528 \u4e91\u7aef\u7248 \uff08\u514d\u5b89\u88c5\uff09 \u514d\u8d39\u672c\u5730\u5b89\u88c5 \u00b7 \u4e91\u7aef\u7248 \u7b80\u4f53\u4e2d\u6587 English \u65e5\u672c\u8a9e \ud55c\uad6d\uc5b4 Espa\u00f1ol Portugu\u00eas (Brasil) \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \ud83d\udcac \u6709\u95ee\u9898\u3001\u60f3\u8981\u65b0\u5e73\u53f0\u3001\u6216\u8005\u60f3\u770b\u770b\u522b\u4eba\u600e\u4e48\u7528\uff1f\u6765 Discord \u793e\u533a \u804a\u804a\u3002 \u2764\ufe0f\u8d5e\u52a9\u5546 \u60f3\u51fa\u73b0\u5728\u8fd9\u91cc\uff1f \u70b9\u51fb\u5c55\u5f00 Bright Data \u4eae\u6570\u636e | \u5168\u7403\u9886\u5148\u7684\u6570\u636e\u91c7\u96c6\u57fa\u7840\u8bbe\u65bd\u3002",
       "category": "AI Tools",
       "score": 52,
       "reasons": [
         "Matches ai tools terms: ai, codex, claude",
         "Trusted specialist source"
+      ]
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "source": "Simon Willison",
+      "published_at": "2026-12-29T20:24:35+00:00",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript sess",
+      "category": "AI Tools",
+      "score": 44,
+      "reasons": [
+        "Matches ai tools terms: ai, agent",
+        "Trusted specialist source",
+        "Published this week"
       ]
     },
     {
@@ -119,91 +179,19 @@
       "published_at": "2026-12-29T20:15:00+00:00",
       "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company\u2019s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "category": "Indie Business",
-      "score": 50,
+      "score": 40,
       "reasons": [
         "Matches indie business terms: profit",
-        "Published in the last 30 hours",
+        "Published this week",
         "Includes concrete operating or outcome data"
       ]
     },
     {
-      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-      "url": "https://melb.now/",
-      "source": "Hacker News",
-      "published_at": "2026-12-29T05:12:17+00:00",
-      "excerpt": "",
-      "popularity": 107,
-      "category": "AI Tools",
-      "score": 47,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 107"
-      ]
-    },
-    {
-      "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-      "source": "TechCrunch",
-      "published_at": "2026-12-29T19:44:30+00:00",
-      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-      "category": "Technology",
-      "score": 46,
-      "reasons": [
-        "Matches technology terms: chip, space",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
-      "source": "TechCrunch",
-      "published_at": "2026-12-29T16:05:00+00:00",
-      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "category": "Technology",
-      "score": 46,
-      "reasons": [
-        "Matches technology terms: semiconductor, robot",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "published_at": "2026-12-30T04:39:27+00:00",
-      "excerpt": "",
-      "popularity": 88,
-      "category": "AI Tools",
-      "score": 46,
-      "reasons": [
-        "Matches ai tools terms: claude",
-        "Trusted specialist source",
-        "Published in the last 30 hours",
-        "Hacker News score: 88"
-      ]
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan",
-      "source": "Lobsters",
-      "published_at": "2026-12-29T01:08:58+00:00",
-      "excerpt": "Comments",
-      "category": "AI Tools",
-      "score": 39,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Trusted specialist source",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "source": "Lobsters",
-      "published_at": "2026-12-29T17:08:16+00:00",
-      "excerpt": "Comments",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "source": "The Pragmatic Engineer",
+      "published_at": "2026-12-30T16:11:37+00:00",
+      "excerpt": "Shawn \u201cswyx\u201d Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
       "category": "AI Tools",
       "score": 39,
       "reasons": [
@@ -227,55 +215,82 @@
       ]
     },
     {
-      "title": "How will we know when we\u2019ve found life beyond Earth?",
-      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars\u2019s Chryse Planitia, extended its sampler arm, and scooped up a\u2026",
+      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+      "url": "https://kol-ot.org/en",
+      "source": "Lobsters",
+      "published_at": "2026-12-30T12:10:24+00:00",
+      "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad. The main constraint is that Hebrew stacks clitic prefixes (\u05d5/\u05e9/\u05d4/\u05d1/\u05db/\u05dc/\u05de and combinations), so a flat dictionary runs into OpenType lookup limits quickly. Instead, the font runs a 3-pass GSUB prefix peeler over ~83k exact words and ~52k stems (~900k forms), plus ~2 ,900 ChainContextSubs",
       "category": "AI Tools",
-      "score": 38,
+      "score": 39,
       "reasons": [
         "Matches ai tools terms: ai",
+        "Trusted specialist source",
         "Published in the last 30 hours"
       ]
     },
     {
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
-      "source": "MIT Technology Review",
-      "published_at": "2026-12-29T10:00:00+00:00",
-      "excerpt": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,\u2026",
-      "category": "AI Tools",
-      "score": 38,
-      "reasons": [
-        "Matches ai tools terms: ai",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Teen Mentors Open the Door to STEM Research",
-      "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
       "source": "IEEE Spectrum",
-      "published_at": "2026-12-29T19:00:03+00:00",
-      "excerpt": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she\u2019d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research p",
-      "category": "Indie Business",
-      "score": 38,
-      "reasons": [
-        "Matches indie business terms: launch",
-        "Published in the last 30 hours"
-      ]
-    },
-    {
-      "title": "Who Gets the Moon\u2019s Radio Spectrum?",
-      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
-      "source": "IEEE Spectrum",
-      "published_at": "2026-12-29T15:00:03+00:00",
-      "excerpt": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications\u2014 on Earth , and now on the moon, too. They\u2019ll gather at the International Telecommunication Union \u2019s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and ",
+      "published_at": "2026-12-30T15:00:03+00:00",
+      "excerpt": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental ",
       "category": "AI Tools",
       "score": 38,
       "reasons": [
         "Matches ai tools terms: ai",
         "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "Top Tech 2027",
+      "url": "https://spectrum.ieee.org/special-reports/top-tech-2027",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-30T13:51:35+00:00",
+      "excerpt": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let\u2019s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going\u2014like power-grid-aware data centers and faster and cheaper AI models\u2014or countering flagrant AI abuse, such as California\u2019s rules to thwart deepfakes. Expect market forces to shape tech, like the rise of the Chinese memory-chip industry and the proliferat",
+      "category": "AI Tools",
+      "score": 38,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "SpaceX made Future Ventures\u2019 investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
+      "source": "TechCrunch",
+      "published_at": "2026-12-29T19:44:30+00:00",
+      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "category": "Technology",
+      "score": 36,
+      "reasons": [
+        "Matches technology terms: chip, space",
+        "Published this week"
+      ]
+    },
+    {
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "source": "TechCrunch",
+      "published_at": "2026-12-30T18:49:46+00:00",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "category": "AI Tools",
+      "score": 35,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published in the last 30 hours"
+      ]
+    },
+    {
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "source": "IEEE Spectrum",
+      "published_at": "2026-12-29T23:09:36+00:00",
+      "excerpt": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect equipment stays idle, and recovery is delayed. A typical case, followed throughout this article, is an edge-related failure pattern that appears across s",
+      "category": "AI Tools",
+      "score": 28,
+      "reasons": [
+        "Matches ai tools terms: ai",
+        "Published this week"
       ]
     }
   ]
